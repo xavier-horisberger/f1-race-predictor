@@ -1,0 +1,341 @@
+Season,Round,GrandPrix,DriverId,FullName,TeamName,Position,Points,Status
+2020,1,Austrian Grand Prix,bottas,Valtteri Bottas,Mercedes,1,25.0,Finished
+2020,1,Austrian Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2020,1,Austrian Grand Prix,norris,Lando Norris,McLaren,3,16.0,Finished
+2020,1,Austrian Grand Prix,hamilton,Lewis Hamilton,Mercedes,4,12.0,Finished
+2020,1,Austrian Grand Prix,sainz,Carlos Sainz,McLaren,5,10.0,Finished
+2020,1,Austrian Grand Prix,perez,Sergio Pérez,Racing Point,6,8.0,Finished
+2020,1,Austrian Grand Prix,gasly,Pierre Gasly,AlphaTauri,7,6.0,Finished
+2020,1,Austrian Grand Prix,ocon,Esteban Ocon,Renault,8,4.0,Finished
+2020,1,Austrian Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,9,2.0,Finished
+2020,1,Austrian Grand Prix,vettel,Sebastian Vettel,Ferrari,10,1.0,Finished
+2020,1,Austrian Grand Prix,latifi,Nicholas Latifi,Williams,11,0.0,Finished
+2020,1,Austrian Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,12,0.0,Suspension
+2020,1,Austrian Grand Prix,albon,Alexander Albon,Red Bull,13,0.0,Electronics
+2020,1,Austrian Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,14,0.0,Wheel
+2020,1,Austrian Grand Prix,russell,George Russell,Williams,15,0.0,Fuel pressure
+2020,1,Austrian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,Brakes
+2020,1,Austrian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,Brakes
+2020,1,Austrian Grand Prix,stroll,Lance Stroll,Racing Point,18,0.0,Engine
+2020,1,Austrian Grand Prix,ricciardo,Daniel Ricciardo,Renault,19,0.0,Overheating
+2020,1,Austrian Grand Prix,max_verstappen,Max Verstappen,Red Bull,20,0.0,Electronics
+2020,2,Styrian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,2,Styrian Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2020,2,Styrian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2020,2,Styrian Grand Prix,albon,Alexander Albon,Red Bull,4,12.0,Finished
+2020,2,Styrian Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2020,2,Styrian Grand Prix,perez,Sergio Pérez,Racing Point,6,8.0,Finished
+2020,2,Styrian Grand Prix,stroll,Lance Stroll,Racing Point,7,6.0,Finished
+2020,2,Styrian Grand Prix,ricciardo,Daniel Ricciardo,Renault,8,4.0,Finished
+2020,2,Styrian Grand Prix,sainz,Carlos Sainz,McLaren,9,3.0,+1 Lap
+2020,2,Styrian Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,10,1.0,+1 Lap
+2020,2,Styrian Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,11,0.0,+1 Lap
+2020,2,Styrian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,0.0,+1 Lap
+2020,2,Styrian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,13,0.0,+1 Lap
+2020,2,Styrian Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,14,0.0,+1 Lap
+2020,2,Styrian Grand Prix,gasly,Pierre Gasly,AlphaTauri,15,0.0,+1 Lap
+2020,2,Styrian Grand Prix,russell,George Russell,Williams,16,0.0,+2 Laps
+2020,2,Styrian Grand Prix,latifi,Nicholas Latifi,Williams,17,0.0,+2 Laps
+2020,2,Styrian Grand Prix,ocon,Esteban Ocon,Renault,18,0.0,Overheating
+2020,2,Styrian Grand Prix,leclerc,Charles Leclerc,Ferrari,19,0.0,Collision damage
+2020,2,Styrian Grand Prix,vettel,Sebastian Vettel,Ferrari,20,0.0,Collision damage
+2020,3,Hungarian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,26.0,Finished
+2020,3,Hungarian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2020,3,Hungarian Grand Prix,bottas,Valtteri Bottas,Mercedes,3,15.0,Finished
+2020,3,Hungarian Grand Prix,stroll,Lance Stroll,Racing Point,4,12.0,Finished
+2020,3,Hungarian Grand Prix,albon,Alexander Albon,Red Bull,5,10.0,Finished
+2020,3,Hungarian Grand Prix,vettel,Sebastian Vettel,Ferrari,6,8.0,+1 Lap
+2020,3,Hungarian Grand Prix,perez,Sergio Pérez,Racing Point,7,6.0,+1 Lap
+2020,3,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,Renault,8,4.0,+1 Lap
+2020,3,Hungarian Grand Prix,sainz,Carlos Sainz,McLaren,9,2.0,+1 Lap
+2020,3,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,1.0,+1 Lap
+2020,3,Hungarian Grand Prix,leclerc,Charles Leclerc,Ferrari,11,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,12,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,norris,Lando Norris,McLaren,13,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,ocon,Esteban Ocon,Renault,14,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,15,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,17,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,russell,George Russell,Williams,18,0.0,+1 Lap
+2020,3,Hungarian Grand Prix,latifi,Nicholas Latifi,Williams,19,0.0,+5 Laps
+2020,3,Hungarian Grand Prix,gasly,Pierre Gasly,AlphaTauri,20,0.0,Engine
+2020,4,British Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,4,British Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,19.0,Finished
+2020,4,British Grand Prix,leclerc,Charles Leclerc,Ferrari,3,15.0,Finished
+2020,4,British Grand Prix,ricciardo,Daniel Ricciardo,Renault,4,12.0,Finished
+2020,4,British Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2020,4,British Grand Prix,ocon,Esteban Ocon,Renault,6,8.0,Finished
+2020,4,British Grand Prix,gasly,Pierre Gasly,AlphaTauri,7,6.0,Finished
+2020,4,British Grand Prix,albon,Alexander Albon,Red Bull,8,4.0,Finished
+2020,4,British Grand Prix,stroll,Lance Stroll,Racing Point,9,2.0,Finished
+2020,4,British Grand Prix,vettel,Sebastian Vettel,Ferrari,10,1.0,Finished
+2020,4,British Grand Prix,bottas,Valtteri Bottas,Mercedes,11,0.0,Finished
+2020,4,British Grand Prix,russell,George Russell,Williams,12,0.0,Finished
+2020,4,British Grand Prix,sainz,Carlos Sainz,McLaren,13,0.0,Finished
+2020,4,British Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,14,0.0,Finished
+2020,4,British Grand Prix,latifi,Nicholas Latifi,Williams,15,0.0,Finished
+2020,4,British Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,Finished
+2020,4,British Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,17,0.0,+1 Lap
+2020,4,British Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,18,0.0,Accident
+2020,4,British Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,0.0,Collision
+2020,4,British Grand Prix,hulkenberg,Nico Hülkenberg,Racing Point,20,0.0,Power Unit
+2020,5,70th Anniversary Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2020,5,70th Anniversary Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,19.0,Finished
+2020,5,70th Anniversary Grand Prix,bottas,Valtteri Bottas,Mercedes,3,15.0,Finished
+2020,5,70th Anniversary Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2020,5,70th Anniversary Grand Prix,albon,Alexander Albon,Red Bull,5,10.0,Finished
+2020,5,70th Anniversary Grand Prix,stroll,Lance Stroll,Racing Point,6,8.0,Finished
+2020,5,70th Anniversary Grand Prix,hulkenberg,Nico Hülkenberg,Racing Point,7,6.0,Finished
+2020,5,70th Anniversary Grand Prix,ocon,Esteban Ocon,Renault,8,4.0,Finished
+2020,5,70th Anniversary Grand Prix,norris,Lando Norris,McLaren,9,2.0,Finished
+2020,5,70th Anniversary Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,10,1.0,Finished
+2020,5,70th Anniversary Grand Prix,gasly,Pierre Gasly,AlphaTauri,11,0.0,Finished
+2020,5,70th Anniversary Grand Prix,vettel,Sebastian Vettel,Ferrari,12,0.0,Finished
+2020,5,70th Anniversary Grand Prix,sainz,Carlos Sainz,McLaren,13,0.0,Finished
+2020,5,70th Anniversary Grand Prix,ricciardo,Daniel Ricciardo,Renault,14,0.0,+1 Lap
+2020,5,70th Anniversary Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,15,0.0,+1 Lap
+2020,5,70th Anniversary Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,+1 Lap
+2020,5,70th Anniversary Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,17,0.0,+1 Lap
+2020,5,70th Anniversary Grand Prix,russell,George Russell,Williams,18,0.0,+1 Lap
+2020,5,70th Anniversary Grand Prix,latifi,Nicholas Latifi,Williams,19,0.0,+1 Lap
+2020,5,70th Anniversary Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,0.0,Retired
+2020,6,Spanish Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,6,Spanish Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2020,6,Spanish Grand Prix,bottas,Valtteri Bottas,Mercedes,3,16.0,Finished
+2020,6,Spanish Grand Prix,stroll,Lance Stroll,Racing Point,4,12.0,+1 Lap
+2020,6,Spanish Grand Prix,perez,Sergio Pérez,Racing Point,5,10.0,+1 Lap
+2020,6,Spanish Grand Prix,sainz,Carlos Sainz,McLaren,6,8.0,+1 Lap
+2020,6,Spanish Grand Prix,vettel,Sebastian Vettel,Ferrari,7,6.0,+1 Lap
+2020,6,Spanish Grand Prix,albon,Alexander Albon,Red Bull,8,4.0,+1 Lap
+2020,6,Spanish Grand Prix,gasly,Pierre Gasly,AlphaTauri,9,2.0,+1 Lap
+2020,6,Spanish Grand Prix,norris,Lando Norris,McLaren,10,1.0,+1 Lap
+2020,6,Spanish Grand Prix,ricciardo,Daniel Ricciardo,Renault,11,0.0,+1 Lap
+2020,6,Spanish Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,12,0.0,+1 Lap
+2020,6,Spanish Grand Prix,ocon,Esteban Ocon,Renault,13,0.0,+1 Lap
+2020,6,Spanish Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,14,0.0,+1 Lap
+2020,6,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,0.0,+1 Lap
+2020,6,Spanish Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,16,0.0,+1 Lap
+2020,6,Spanish Grand Prix,russell,George Russell,Williams,17,0.0,+1 Lap
+2020,6,Spanish Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,+2 Laps
+2020,6,Spanish Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,19,0.0,+2 Laps
+2020,6,Spanish Grand Prix,leclerc,Charles Leclerc,Ferrari,20,0.0,Electronics
+2020,7,Belgian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,7,Belgian Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2020,7,Belgian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2020,7,Belgian Grand Prix,ricciardo,Daniel Ricciardo,Renault,4,13.0,Finished
+2020,7,Belgian Grand Prix,ocon,Esteban Ocon,Renault,5,10.0,Finished
+2020,7,Belgian Grand Prix,albon,Alexander Albon,Red Bull,6,8.0,Finished
+2020,7,Belgian Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2020,7,Belgian Grand Prix,gasly,Pierre Gasly,AlphaTauri,8,4.0,Finished
+2020,7,Belgian Grand Prix,stroll,Lance Stroll,Racing Point,9,2.0,Finished
+2020,7,Belgian Grand Prix,perez,Sergio Pérez,Racing Point,10,1.0,Finished
+2020,7,Belgian Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,11,0.0,Finished
+2020,7,Belgian Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,12,0.0,Finished
+2020,7,Belgian Grand Prix,vettel,Sebastian Vettel,Ferrari,13,0.0,Finished
+2020,7,Belgian Grand Prix,leclerc,Charles Leclerc,Ferrari,14,0.0,Finished
+2020,7,Belgian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,15,0.0,Finished
+2020,7,Belgian Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,Finished
+2020,7,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,Finished
+2020,7,Belgian Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,18,0.0,Accident
+2020,7,Belgian Grand Prix,russell,George Russell,Williams,19,0.0,Debris
+2020,7,Belgian Grand Prix,sainz,Carlos Sainz,McLaren,20,0.0,Exhaust
+2020,8,Italian Grand Prix,gasly,Pierre Gasly,AlphaTauri,1,25.0,Finished
+2020,8,Italian Grand Prix,sainz,Carlos Sainz,McLaren,2,18.0,Finished
+2020,8,Italian Grand Prix,stroll,Lance Stroll,Racing Point,3,15.0,Finished
+2020,8,Italian Grand Prix,norris,Lando Norris,McLaren,4,12.0,Finished
+2020,8,Italian Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,Finished
+2020,8,Italian Grand Prix,ricciardo,Daniel Ricciardo,Renault,6,8.0,Finished
+2020,8,Italian Grand Prix,hamilton,Lewis Hamilton,Mercedes,7,7.0,Finished
+2020,8,Italian Grand Prix,ocon,Esteban Ocon,Renault,8,4.0,Finished
+2020,8,Italian Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,9,2.0,Finished
+2020,8,Italian Grand Prix,perez,Sergio Pérez,Racing Point,10,1.0,Finished
+2020,8,Italian Grand Prix,latifi,Nicholas Latifi,Williams,11,0.0,Finished
+2020,8,Italian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,12,0.0,Finished
+2020,8,Italian Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,13,0.0,Finished
+2020,8,Italian Grand Prix,russell,George Russell,Williams,14,0.0,Finished
+2020,8,Italian Grand Prix,albon,Alexander Albon,Red Bull,15,0.0,Finished
+2020,8,Italian Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,16,0.0,Finished
+2020,8,Italian Grand Prix,max_verstappen,Max Verstappen,Red Bull,17,0.0,Power Unit
+2020,8,Italian Grand Prix,leclerc,Charles Leclerc,Ferrari,18,0.0,Accident
+2020,8,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,0.0,Power Unit
+2020,8,Italian Grand Prix,vettel,Sebastian Vettel,Ferrari,20,0.0,Brakes
+2020,9,Tuscan Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,26.0,Finished
+2020,9,Tuscan Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2020,9,Tuscan Grand Prix,albon,Alexander Albon,Red Bull,3,15.0,Finished
+2020,9,Tuscan Grand Prix,ricciardo,Daniel Ricciardo,Renault,4,12.0,Finished
+2020,9,Tuscan Grand Prix,perez,Sergio Pérez,Racing Point,5,10.0,Finished
+2020,9,Tuscan Grand Prix,norris,Lando Norris,McLaren,6,8.0,Finished
+2020,9,Tuscan Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,7,6.0,Finished
+2020,9,Tuscan Grand Prix,leclerc,Charles Leclerc,Ferrari,8,4.0,Finished
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,9,2.0,Finished
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,Ferrari,10,1.0,Finished
+2020,9,Tuscan Grand Prix,russell,George Russell,Williams,11,0.0,Finished
+2020,9,Tuscan Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,12,0.0,Finished
+2020,9,Tuscan Grand Prix,stroll,Lance Stroll,Racing Point,13,0.0,Puncture
+2020,9,Tuscan Grand Prix,ocon,Esteban Ocon,Renault,14,0.0,Brakes
+2020,9,Tuscan Grand Prix,latifi,Nicholas Latifi,Williams,15,0.0,Collision
+2020,9,Tuscan Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,Collision
+2020,9,Tuscan Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,17,0.0,Collision
+2020,9,Tuscan Grand Prix,sainz,Carlos Sainz,McLaren,18,0.0,Collision
+2020,9,Tuscan Grand Prix,max_verstappen,Max Verstappen,Red Bull,19,0.0,Collision
+2020,9,Tuscan Grand Prix,gasly,Pierre Gasly,AlphaTauri,20,0.0,Collision
+2020,10,Russian Grand Prix,bottas,Valtteri Bottas,Mercedes,1,26.0,Finished
+2020,10,Russian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2020,10,Russian Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2020,10,Russian Grand Prix,perez,Sergio Pérez,Racing Point,4,12.0,Finished
+2020,10,Russian Grand Prix,ricciardo,Daniel Ricciardo,Renault,5,10.0,Finished
+2020,10,Russian Grand Prix,leclerc,Charles Leclerc,Ferrari,6,8.0,Finished
+2020,10,Russian Grand Prix,ocon,Esteban Ocon,Renault,7,6.0,Finished
+2020,10,Russian Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,8,4.0,Finished
+2020,10,Russian Grand Prix,gasly,Pierre Gasly,AlphaTauri,9,2.0,Finished
+2020,10,Russian Grand Prix,albon,Alexander Albon,Red Bull,10,1.0,Finished
+2020,10,Russian Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,11,0.0,+1 Lap
+2020,10,Russian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,0.0,+1 Lap
+2020,10,Russian Grand Prix,vettel,Sebastian Vettel,Ferrari,13,0.0,+1 Lap
+2020,10,Russian Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,14,0.0,+1 Lap
+2020,10,Russian Grand Prix,norris,Lando Norris,McLaren,15,0.0,+1 Lap
+2020,10,Russian Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,+1 Lap
+2020,10,Russian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,17,0.0,+1 Lap
+2020,10,Russian Grand Prix,russell,George Russell,Williams,18,0.0,+1 Lap
+2020,10,Russian Grand Prix,sainz,Carlos Sainz,McLaren,19,0.0,Accident
+2020,10,Russian Grand Prix,stroll,Lance Stroll,Racing Point,20,0.0,Collision
+2020,11,Eifel Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,11,Eifel Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,19.0,Finished
+2020,11,Eifel Grand Prix,ricciardo,Daniel Ricciardo,Renault,3,15.0,Finished
+2020,11,Eifel Grand Prix,perez,Sergio Pérez,Racing Point,4,12.0,Finished
+2020,11,Eifel Grand Prix,sainz,Carlos Sainz,McLaren,5,10.0,Finished
+2020,11,Eifel Grand Prix,gasly,Pierre Gasly,AlphaTauri,6,8.0,Finished
+2020,11,Eifel Grand Prix,leclerc,Charles Leclerc,Ferrari,7,6.0,Finished
+2020,11,Eifel Grand Prix,hulkenberg,Nico Hülkenberg,Racing Point,8,4.0,Finished
+2020,11,Eifel Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,9,2.0,Finished
+2020,11,Eifel Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,10,1.0,Finished
+2020,11,Eifel Grand Prix,vettel,Sebastian Vettel,Ferrari,11,0.0,Finished
+2020,11,Eifel Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,12,0.0,Finished
+2020,11,Eifel Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,0.0,Finished
+2020,11,Eifel Grand Prix,latifi,Nicholas Latifi,Williams,14,0.0,Finished
+2020,11,Eifel Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,15,0.0,Finished
+2020,11,Eifel Grand Prix,norris,Lando Norris,McLaren,16,0.0,Power Unit
+2020,11,Eifel Grand Prix,albon,Alexander Albon,Red Bull,17,0.0,Radiator
+2020,11,Eifel Grand Prix,ocon,Esteban Ocon,Renault,18,0.0,Gearbox
+2020,11,Eifel Grand Prix,bottas,Valtteri Bottas,Mercedes,19,0.0,Power Unit
+2020,11,Eifel Grand Prix,russell,George Russell,Williams,20,0.0,Collision
+2020,12,Portuguese Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,26.0,Finished
+2020,12,Portuguese Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2020,12,Portuguese Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2020,12,Portuguese Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2020,12,Portuguese Grand Prix,gasly,Pierre Gasly,AlphaTauri,5,10.0,+1 Lap
+2020,12,Portuguese Grand Prix,sainz,Carlos Sainz,McLaren,6,8.0,+1 Lap
+2020,12,Portuguese Grand Prix,perez,Sergio Pérez,Racing Point,7,6.0,+1 Lap
+2020,12,Portuguese Grand Prix,ocon,Esteban Ocon,Renault,8,4.0,+1 Lap
+2020,12,Portuguese Grand Prix,ricciardo,Daniel Ricciardo,Renault,9,2.0,+1 Lap
+2020,12,Portuguese Grand Prix,vettel,Sebastian Vettel,Ferrari,10,1.0,+1 Lap
+2020,12,Portuguese Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,11,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,albon,Alexander Albon,Red Bull,12,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,norris,Lando Norris,McLaren,13,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,russell,George Russell,Williams,14,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,15,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,17,0.0,+1 Lap
+2020,12,Portuguese Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,+2 Laps
+2020,12,Portuguese Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,19,0.0,+2 Laps
+2020,12,Portuguese Grand Prix,stroll,Lance Stroll,Racing Point,20,0.0,Collision damage
+2020,13,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,26.0,Finished
+2020,13,Emilia Romagna Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2020,13,Emilia Romagna Grand Prix,ricciardo,Daniel Ricciardo,Renault,3,15.0,Finished
+2020,13,Emilia Romagna Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,4,12.0,Finished
+2020,13,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,Ferrari,5,10.0,Finished
+2020,13,Emilia Romagna Grand Prix,perez,Sergio Pérez,Racing Point,6,8.0,Finished
+2020,13,Emilia Romagna Grand Prix,sainz,Carlos Sainz,McLaren,7,6.0,Finished
+2020,13,Emilia Romagna Grand Prix,norris,Lando Norris,McLaren,8,4.0,Finished
+2020,13,Emilia Romagna Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,9,2.0,Finished
+2020,13,Emilia Romagna Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,10,1.0,Finished
+2020,13,Emilia Romagna Grand Prix,latifi,Nicholas Latifi,Williams,11,0.0,Finished
+2020,13,Emilia Romagna Grand Prix,vettel,Sebastian Vettel,Ferrari,12,0.0,Finished
+2020,13,Emilia Romagna Grand Prix,stroll,Lance Stroll,Racing Point,13,0.0,Finished
+2020,13,Emilia Romagna Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,14,0.0,Finished
+2020,13,Emilia Romagna Grand Prix,albon,Alexander Albon,Red Bull,15,0.0,Finished
+2020,13,Emilia Romagna Grand Prix,russell,George Russell,Williams,16,0.0,Accident
+2020,13,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,Red Bull,17,0.0,Puncture
+2020,13,Emilia Romagna Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,0.0,Illness
+2020,13,Emilia Romagna Grand Prix,ocon,Esteban Ocon,Renault,19,0.0,Gearbox
+2020,13,Emilia Romagna Grand Prix,gasly,Pierre Gasly,AlphaTauri,20,0.0,Water pressure
+2020,14,Turkish Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,14,Turkish Grand Prix,perez,Sergio Pérez,Racing Point,2,18.0,Finished
+2020,14,Turkish Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2020,14,Turkish Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2020,14,Turkish Grand Prix,sainz,Carlos Sainz,McLaren,5,10.0,Finished
+2020,14,Turkish Grand Prix,max_verstappen,Max Verstappen,Red Bull,6,8.0,Finished
+2020,14,Turkish Grand Prix,albon,Alexander Albon,Red Bull,7,6.0,Finished
+2020,14,Turkish Grand Prix,norris,Lando Norris,McLaren,8,5.0,Finished
+2020,14,Turkish Grand Prix,stroll,Lance Stroll,Racing Point,9,2.0,Finished
+2020,14,Turkish Grand Prix,ricciardo,Daniel Ricciardo,Renault,10,1.0,Finished
+2020,14,Turkish Grand Prix,ocon,Esteban Ocon,Renault,11,0.0,+1 Lap
+2020,14,Turkish Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,12,0.0,+1 Lap
+2020,14,Turkish Grand Prix,gasly,Pierre Gasly,AlphaTauri,13,0.0,+1 Lap
+2020,14,Turkish Grand Prix,bottas,Valtteri Bottas,Mercedes,14,0.0,+1 Lap
+2020,14,Turkish Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,15,0.0,+1 Lap
+2020,14,Turkish Grand Prix,russell,George Russell,Williams,16,0.0,+1 Lap
+2020,14,Turkish Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,Withdrew
+2020,14,Turkish Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,18,0.0,Collision damage
+2020,14,Turkish Grand Prix,latifi,Nicholas Latifi,Williams,19,0.0,Collision damage
+2020,14,Turkish Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,20,0.0,Gearbox
+2020,15,Bahrain Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2020,15,Bahrain Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,19.0,Finished
+2020,15,Bahrain Grand Prix,albon,Alexander Albon,Red Bull,3,15.0,Finished
+2020,15,Bahrain Grand Prix,norris,Lando Norris,McLaren,4,12.0,Finished
+2020,15,Bahrain Grand Prix,sainz,Carlos Sainz,McLaren,5,10.0,Finished
+2020,15,Bahrain Grand Prix,gasly,Pierre Gasly,AlphaTauri,6,8.0,Finished
+2020,15,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,Renault,7,6.0,Finished
+2020,15,Bahrain Grand Prix,bottas,Valtteri Bottas,Mercedes,8,4.0,Finished
+2020,15,Bahrain Grand Prix,ocon,Esteban Ocon,Renault,9,2.0,Finished
+2020,15,Bahrain Grand Prix,leclerc,Charles Leclerc,Ferrari,10,1.0,+1 Lap
+2020,15,Bahrain Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,11,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,russell,George Russell,Williams,12,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,vettel,Sebastian Vettel,Ferrari,13,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,latifi,Nicholas Latifi,Williams,14,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,15,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,16,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,+1 Lap
+2020,15,Bahrain Grand Prix,perez,Sergio Pérez,Racing Point,18,0.0,Engine
+2020,15,Bahrain Grand Prix,stroll,Lance Stroll,Racing Point,19,0.0,Collision
+2020,15,Bahrain Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,20,0.0,Collision
+2020,16,Sakhir Grand Prix,perez,Sergio Pérez,Racing Point,1,25.0,Finished
+2020,16,Sakhir Grand Prix,ocon,Esteban Ocon,Renault,2,18.0,Finished
+2020,16,Sakhir Grand Prix,stroll,Lance Stroll,Racing Point,3,15.0,Finished
+2020,16,Sakhir Grand Prix,sainz,Carlos Sainz,McLaren,4,12.0,Finished
+2020,16,Sakhir Grand Prix,ricciardo,Daniel Ricciardo,Renault,5,10.0,Finished
+2020,16,Sakhir Grand Prix,albon,Alexander Albon,Red Bull,6,8.0,Finished
+2020,16,Sakhir Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,7,6.0,Finished
+2020,16,Sakhir Grand Prix,bottas,Valtteri Bottas,Mercedes,8,4.0,Finished
+2020,16,Sakhir Grand Prix,russell,George Russell,Mercedes,9,3.0,Finished
+2020,16,Sakhir Grand Prix,norris,Lando Norris,McLaren,10,1.0,Finished
+2020,16,Sakhir Grand Prix,gasly,Pierre Gasly,AlphaTauri,11,0.0,Finished
+2020,16,Sakhir Grand Prix,vettel,Sebastian Vettel,Ferrari,12,0.0,Finished
+2020,16,Sakhir Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,13,0.0,Finished
+2020,16,Sakhir Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,14,0.0,Finished
+2020,16,Sakhir Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,0.0,Finished
+2020,16,Sakhir Grand Prix,aitken,Jack Aitken,Williams,16,0.0,Finished
+2020,16,Sakhir Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,Haas F1 Team,17,0.0,Finished
+2020,16,Sakhir Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,Engine
+2020,16,Sakhir Grand Prix,max_verstappen,Max Verstappen,Red Bull,19,0.0,Accident
+2020,16,Sakhir Grand Prix,leclerc,Charles Leclerc,Ferrari,20,0.0,Collision
+2020,17,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2020,17,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2020,17,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2020,17,Abu Dhabi Grand Prix,albon,Alexander Albon,Red Bull,4,12.0,Finished
+2020,17,Abu Dhabi Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2020,17,Abu Dhabi Grand Prix,sainz,Carlos Sainz,McLaren,6,8.0,Finished
+2020,17,Abu Dhabi Grand Prix,ricciardo,Daniel Ricciardo,Renault,7,7.0,Finished
+2020,17,Abu Dhabi Grand Prix,gasly,Pierre Gasly,AlphaTauri,8,4.0,Finished
+2020,17,Abu Dhabi Grand Prix,ocon,Esteban Ocon,Renault,9,2.0,Finished
+2020,17,Abu Dhabi Grand Prix,stroll,Lance Stroll,Racing Point,10,1.0,Finished
+2020,17,Abu Dhabi Grand Prix,kvyat,Daniil Kvyat,AlphaTauri,11,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,raikkonen,Kimi Räikkönen,Alfa Romeo,12,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,Ferrari,13,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,vettel,Sebastian Vettel,Ferrari,14,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,russell,George Russell,Williams,15,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,giovinazzi,Antonio Giovinazzi,Alfa Romeo,16,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,latifi,Nicholas Latifi,Williams,17,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,0.0,+1 Lap
+2020,17,Abu Dhabi Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,Haas F1 Team,19,0.0,+2 Laps
+2020,17,Abu Dhabi Grand Prix,perez,Sergio Pérez,Racing Point,20,0.0,Transmission

@@ -1,0 +1,441 @@
+Season,Round,GrandPrix,DriverId,FullName,TeamName,Position,Points,Status
+2022,1,Bahrain Grand Prix,leclerc,Charles Leclerc,Ferrari,1,26.0,Finished
+2022,1,Bahrain Grand Prix,sainz,Carlos Sainz,Ferrari,2,18.0,Finished
+2022,1,Bahrain Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2022,1,Bahrain Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2022,1,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,10.0,Finished
+2022,1,Bahrain Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,6,8.0,Finished
+2022,1,Bahrain Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,7,6.0,Finished
+2022,1,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,8,4.0,Finished
+2022,1,Bahrain Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,9,2.0,Finished
+2022,1,Bahrain Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,10,1.0,Finished
+2022,1,Bahrain Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,11,0.0,Finished
+2022,1,Bahrain Grand Prix,stroll,Lance Stroll,Aston Martin,12,0.0,Finished
+2022,1,Bahrain Grand Prix,albon,Alexander Albon,Williams,13,0.0,Finished
+2022,1,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,McLaren,14,0.0,Finished
+2022,1,Bahrain Grand Prix,norris,Lando Norris,McLaren,15,0.0,Finished
+2022,1,Bahrain Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,Finished
+2022,1,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,Aston Martin,17,0.0,Finished
+2022,1,Bahrain Grand Prix,perez,Sergio Pérez,Red Bull,18,0.0,Fuel pressure
+2022,1,Bahrain Grand Prix,max_verstappen,Max Verstappen,Red Bull,19,0.0,Fuel pressure
+2022,1,Bahrain Grand Prix,gasly,Pierre Gasly,AlphaTauri,20,0.0,Power Unit
+2022,2,Saudi Arabian Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,2,Saudi Arabian Grand Prix,leclerc,Charles Leclerc,Ferrari,2,19.0,Finished
+2022,2,Saudi Arabian Grand Prix,sainz,Carlos Sainz,Ferrari,3,15.0,Finished
+2022,2,Saudi Arabian Grand Prix,perez,Sergio Pérez,Red Bull,4,12.0,Finished
+2022,2,Saudi Arabian Grand Prix,russell,George Russell,Mercedes,5,10.0,Finished
+2022,2,Saudi Arabian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,6,8.0,Finished
+2022,2,Saudi Arabian Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2022,2,Saudi Arabian Grand Prix,gasly,Pierre Gasly,AlphaTauri,8,4.0,Finished
+2022,2,Saudi Arabian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,2.0,Finished
+2022,2,Saudi Arabian Grand Prix,hamilton,Lewis Hamilton,Mercedes,10,1.0,Finished
+2022,2,Saudi Arabian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,11,0.0,Finished
+2022,2,Saudi Arabian Grand Prix,hulkenberg,Nico Hülkenberg,Aston Martin,12,0.0,Finished
+2022,2,Saudi Arabian Grand Prix,stroll,Lance Stroll,Aston Martin,13,0.0,+1 Lap
+2022,2,Saudi Arabian Grand Prix,albon,Alexander Albon,Williams,14,0.0,Collision damage
+2022,2,Saudi Arabian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,15,0.0,Cooling system
+2022,2,Saudi Arabian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,16,0.0,Water pump
+2022,2,Saudi Arabian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,17,0.0,Gearbox
+2022,2,Saudi Arabian Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,Accident
+2022,2,Saudi Arabian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,19,0.0,Power Unit
+2022,2,Saudi Arabian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,20,0.0,Withdrew
+2022,3,Australian Grand Prix,leclerc,Charles Leclerc,Ferrari,1,26.0,Finished
+2022,3,Australian Grand Prix,perez,Sergio Pérez,Red Bull,2,18.0,Finished
+2022,3,Australian Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2022,3,Australian Grand Prix,hamilton,Lewis Hamilton,Mercedes,4,12.0,Finished
+2022,3,Australian Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2022,3,Australian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,6,8.0,Finished
+2022,3,Australian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,7,6.0,Finished
+2022,3,Australian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,8,4.0,Finished
+2022,3,Australian Grand Prix,gasly,Pierre Gasly,AlphaTauri,9,2.0,Finished
+2022,3,Australian Grand Prix,albon,Alexander Albon,Williams,10,1.0,Finished
+2022,3,Australian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,11,0.0,Finished
+2022,3,Australian Grand Prix,stroll,Lance Stroll,Aston Martin,12,0.0,Finished
+2022,3,Australian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,13,0.0,+1 Lap
+2022,3,Australian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,0.0,+1 Lap
+2022,3,Australian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,15,0.0,+1 Lap
+2022,3,Australian Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,+1 Lap
+2022,3,Australian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,17,0.0,+1 Lap
+2022,3,Australian Grand Prix,max_verstappen,Max Verstappen,Red Bull,18,0.0,Fuel leak
+2022,3,Australian Grand Prix,vettel,Sebastian Vettel,Aston Martin,19,0.0,Accident
+2022,3,Australian Grand Prix,sainz,Carlos Sainz,Ferrari,20,0.0,Spun off
+2022,4,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,26.0,Finished
+2022,4,Emilia Romagna Grand Prix,perez,Sergio Pérez,Red Bull,2,18.0,Finished
+2022,4,Emilia Romagna Grand Prix,norris,Lando Norris,McLaren,3,15.0,Finished
+2022,4,Emilia Romagna Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2022,4,Emilia Romagna Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,5,10.0,Finished
+2022,4,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,Ferrari,6,8.0,Finished
+2022,4,Emilia Romagna Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,7,6.0,Finished
+2022,4,Emilia Romagna Grand Prix,vettel,Sebastian Vettel,Aston Martin,8,4.0,Finished
+2022,4,Emilia Romagna Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,2.0,Finished
+2022,4,Emilia Romagna Grand Prix,stroll,Lance Stroll,Aston Martin,10,1.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,albon,Alexander Albon,Williams,11,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,gasly,Pierre Gasly,AlphaTauri,12,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,Mercedes,13,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,14,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,15,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,17,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,ricciardo,Daniel Ricciardo,McLaren,18,0.0,+1 Lap
+2022,4,Emilia Romagna Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,19,0.0,Collision damage
+2022,4,Emilia Romagna Grand Prix,sainz,Carlos Sainz,Ferrari,20,0.0,Collision
+2022,5,Miami Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,26.0,Finished
+2022,5,Miami Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2022,5,Miami Grand Prix,sainz,Carlos Sainz,Ferrari,3,15.0,Finished
+2022,5,Miami Grand Prix,perez,Sergio Pérez,Red Bull,4,12.0,Finished
+2022,5,Miami Grand Prix,russell,George Russell,Mercedes,5,10.0,Finished
+2022,5,Miami Grand Prix,hamilton,Lewis Hamilton,Mercedes,6,8.0,Finished
+2022,5,Miami Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,7,6.0,Finished
+2022,5,Miami Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,8,4.0,Finished
+2022,5,Miami Grand Prix,albon,Alexander Albon,Williams,9,2.0,Finished
+2022,5,Miami Grand Prix,stroll,Lance Stroll,Aston Martin,10,1.0,Finished
+2022,5,Miami Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,11,0.0,Finished
+2022,5,Miami Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,12,0.0,Finished
+2022,5,Miami Grand Prix,ricciardo,Daniel Ricciardo,McLaren,13,0.0,Finished
+2022,5,Miami Grand Prix,latifi,Nicholas Latifi,Williams,14,0.0,Finished
+2022,5,Miami Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,15,0.0,Finished
+2022,5,Miami Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,Front wing
+2022,5,Miami Grand Prix,vettel,Sebastian Vettel,Aston Martin,17,0.0,Collision
+2022,5,Miami Grand Prix,gasly,Pierre Gasly,AlphaTauri,18,0.0,Suspension
+2022,5,Miami Grand Prix,norris,Lando Norris,McLaren,19,0.0,Collision
+2022,5,Miami Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,20,0.0,Water leak
+2022,6,Spanish Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,6,Spanish Grand Prix,perez,Sergio Pérez,Red Bull,2,19.0,Finished
+2022,6,Spanish Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2022,6,Spanish Grand Prix,sainz,Carlos Sainz,Ferrari,4,12.0,Finished
+2022,6,Spanish Grand Prix,hamilton,Lewis Hamilton,Mercedes,5,10.0,Finished
+2022,6,Spanish Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,6,8.0,Finished
+2022,6,Spanish Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,7,6.0,Finished
+2022,6,Spanish Grand Prix,norris,Lando Norris,McLaren,8,4.0,Finished
+2022,6,Spanish Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,9,2.0,+1 Lap
+2022,6,Spanish Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,10,1.0,+1 Lap
+2022,6,Spanish Grand Prix,vettel,Sebastian Vettel,Aston Martin,11,0.0,+1 Lap
+2022,6,Spanish Grand Prix,ricciardo,Daniel Ricciardo,McLaren,12,0.0,+1 Lap
+2022,6,Spanish Grand Prix,gasly,Pierre Gasly,AlphaTauri,13,0.0,+1 Lap
+2022,6,Spanish Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,14,0.0,+1 Lap
+2022,6,Spanish Grand Prix,stroll,Lance Stroll,Aston Martin,15,0.0,+1 Lap
+2022,6,Spanish Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,+2 Laps
+2022,6,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,+2 Laps
+2022,6,Spanish Grand Prix,albon,Alexander Albon,Williams,18,0.0,+2 Laps
+2022,6,Spanish Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,19,0.0,Power loss
+2022,6,Spanish Grand Prix,leclerc,Charles Leclerc,Ferrari,20,0.0,Turbo
+2022,7,Monaco Grand Prix,perez,Sergio Pérez,Red Bull,1,25.0,Finished
+2022,7,Monaco Grand Prix,sainz,Carlos Sainz,Ferrari,2,18.0,Finished
+2022,7,Monaco Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2022,7,Monaco Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2022,7,Monaco Grand Prix,russell,George Russell,Mercedes,5,10.0,Finished
+2022,7,Monaco Grand Prix,norris,Lando Norris,McLaren,6,9.0,Finished
+2022,7,Monaco Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,7,6.0,Finished
+2022,7,Monaco Grand Prix,hamilton,Lewis Hamilton,Mercedes,8,4.0,Finished
+2022,7,Monaco Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,9,2.0,Finished
+2022,7,Monaco Grand Prix,vettel,Sebastian Vettel,Aston Martin,10,1.0,Finished
+2022,7,Monaco Grand Prix,gasly,Pierre Gasly,AlphaTauri,11,0.0,Finished
+2022,7,Monaco Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,12,0.0,Finished
+2022,7,Monaco Grand Prix,ricciardo,Daniel Ricciardo,McLaren,13,0.0,Finished
+2022,7,Monaco Grand Prix,stroll,Lance Stroll,Aston Martin,14,0.0,Finished
+2022,7,Monaco Grand Prix,latifi,Nicholas Latifi,Williams,15,0.0,+1 Lap
+2022,7,Monaco Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,16,0.0,+1 Lap
+2022,7,Monaco Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,17,0.0,+1 Lap
+2022,7,Monaco Grand Prix,albon,Alexander Albon,Williams,18,0.0,Mechanical
+2022,7,Monaco Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,19,0.0,Accident
+2022,7,Monaco Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,0.0,Water pressure
+2022,8,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,8,Azerbaijan Grand Prix,perez,Sergio Pérez,Red Bull,2,19.0,Finished
+2022,8,Azerbaijan Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2022,8,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,Mercedes,4,12.0,Finished
+2022,8,Azerbaijan Grand Prix,gasly,Pierre Gasly,AlphaTauri,5,10.0,Finished
+2022,8,Azerbaijan Grand Prix,vettel,Sebastian Vettel,Aston Martin,6,8.0,Finished
+2022,8,Azerbaijan Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,7,6.0,Finished
+2022,8,Azerbaijan Grand Prix,ricciardo,Daniel Ricciardo,McLaren,8,4.0,Finished
+2022,8,Azerbaijan Grand Prix,norris,Lando Norris,McLaren,9,2.0,Finished
+2022,8,Azerbaijan Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,10,1.0,Finished
+2022,8,Azerbaijan Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,11,0.0,+1 Lap
+2022,8,Azerbaijan Grand Prix,albon,Alexander Albon,Williams,12,0.0,+1 Lap
+2022,8,Azerbaijan Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,13,0.0,+1 Lap
+2022,8,Azerbaijan Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,14,0.0,+1 Lap
+2022,8,Azerbaijan Grand Prix,latifi,Nicholas Latifi,Williams,15,0.0,+1 Lap
+2022,8,Azerbaijan Grand Prix,stroll,Lance Stroll,Aston Martin,16,0.0,Vibrations
+2022,8,Azerbaijan Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,Power Unit
+2022,8,Azerbaijan Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,18,0.0,Hydraulics
+2022,8,Azerbaijan Grand Prix,leclerc,Charles Leclerc,Ferrari,19,0.0,Power Unit
+2022,8,Azerbaijan Grand Prix,sainz,Carlos Sainz,Ferrari,20,0.0,Hydraulics
+2022,9,Canadian Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,9,Canadian Grand Prix,sainz,Carlos Sainz,Ferrari,2,19.0,Finished
+2022,9,Canadian Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2022,9,Canadian Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2022,9,Canadian Grand Prix,leclerc,Charles Leclerc,Ferrari,5,10.0,Finished
+2022,9,Canadian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,6,8.0,Finished
+2022,9,Canadian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,7,6.0,Finished
+2022,9,Canadian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,8,4.0,Finished
+2022,9,Canadian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,9,2.0,Finished
+2022,9,Canadian Grand Prix,stroll,Lance Stroll,Aston Martin,10,1.0,Finished
+2022,9,Canadian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,11,0.0,Finished
+2022,9,Canadian Grand Prix,vettel,Sebastian Vettel,Aston Martin,12,0.0,Finished
+2022,9,Canadian Grand Prix,albon,Alexander Albon,Williams,13,0.0,Finished
+2022,9,Canadian Grand Prix,gasly,Pierre Gasly,AlphaTauri,14,0.0,Finished
+2022,9,Canadian Grand Prix,norris,Lando Norris,McLaren,15,0.0,Finished
+2022,9,Canadian Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,Finished
+2022,9,Canadian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,Finished
+2022,9,Canadian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,18,0.0,Accident
+2022,9,Canadian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,19,0.0,Engine
+2022,9,Canadian Grand Prix,perez,Sergio Pérez,Red Bull,20,0.0,Gearbox
+2022,10,British Grand Prix,sainz,Carlos Sainz,Ferrari,1,25.0,Finished
+2022,10,British Grand Prix,perez,Sergio Pérez,Red Bull,2,18.0,Finished
+2022,10,British Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,16.0,Finished
+2022,10,British Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2022,10,British Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,5,10.0,Finished
+2022,10,British Grand Prix,norris,Lando Norris,McLaren,6,8.0,Finished
+2022,10,British Grand Prix,max_verstappen,Max Verstappen,Red Bull,7,6.0,Finished
+2022,10,British Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,8,4.0,Finished
+2022,10,British Grand Prix,vettel,Sebastian Vettel,Aston Martin,9,2.0,Finished
+2022,10,British Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,1.0,Finished
+2022,10,British Grand Prix,stroll,Lance Stroll,Aston Martin,11,0.0,Finished
+2022,10,British Grand Prix,latifi,Nicholas Latifi,Williams,12,0.0,Finished
+2022,10,British Grand Prix,ricciardo,Daniel Ricciardo,McLaren,13,0.0,Finished
+2022,10,British Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,14,0.0,Finished
+2022,10,British Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,15,0.0,Fuel pump
+2022,10,British Grand Prix,gasly,Pierre Gasly,AlphaTauri,16,0.0,Collision damage
+2022,10,British Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,17,0.0,Gearbox
+2022,10,British Grand Prix,russell,George Russell,Mercedes,18,0.0,Collision
+2022,10,British Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,19,0.0,Collision
+2022,10,British Grand Prix,albon,Alexander Albon,Williams,20,0.0,Collision
+2022,11,Austrian Grand Prix,leclerc,Charles Leclerc,Ferrari,1,25.0,Finished
+2022,11,Austrian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,19.0,Finished
+2022,11,Austrian Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2022,11,Austrian Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2022,11,Austrian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,5,10.0,Finished
+2022,11,Austrian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,6,8.0,+1 Lap
+2022,11,Austrian Grand Prix,norris,Lando Norris,McLaren,7,6.0,+1 Lap
+2022,11,Austrian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,4.0,+1 Lap
+2022,11,Austrian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,9,2.0,+1 Lap
+2022,11,Austrian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,10,1.0,+1 Lap
+2022,11,Austrian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,11,0.0,+1 Lap
+2022,11,Austrian Grand Prix,albon,Alexander Albon,Williams,12,0.0,+1 Lap
+2022,11,Austrian Grand Prix,stroll,Lance Stroll,Aston Martin,13,0.0,+1 Lap
+2022,11,Austrian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,14,0.0,+1 Lap
+2022,11,Austrian Grand Prix,gasly,Pierre Gasly,AlphaTauri,15,0.0,+1 Lap
+2022,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,16,0.0,+1 Lap
+2022,11,Austrian Grand Prix,vettel,Sebastian Vettel,Aston Martin,17,0.0,+1 Lap
+2022,11,Austrian Grand Prix,sainz,Carlos Sainz,Ferrari,18,0.0,Power Unit
+2022,11,Austrian Grand Prix,latifi,Nicholas Latifi,Williams,19,0.0,Undertray
+2022,11,Austrian Grand Prix,perez,Sergio Pérez,Red Bull,20,0.0,Collision damage
+2022,12,French Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,12,French Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2022,12,French Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2022,12,French Grand Prix,perez,Sergio Pérez,Red Bull,4,12.0,Finished
+2022,12,French Grand Prix,sainz,Carlos Sainz,Ferrari,5,11.0,Finished
+2022,12,French Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,6,8.0,Finished
+2022,12,French Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2022,12,French Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,8,4.0,Finished
+2022,12,French Grand Prix,ricciardo,Daniel Ricciardo,McLaren,9,2.0,Finished
+2022,12,French Grand Prix,stroll,Lance Stroll,Aston Martin,10,1.0,Finished
+2022,12,French Grand Prix,vettel,Sebastian Vettel,Aston Martin,11,0.0,Finished
+2022,12,French Grand Prix,gasly,Pierre Gasly,AlphaTauri,12,0.0,Finished
+2022,12,French Grand Prix,albon,Alexander Albon,Williams,13,0.0,Finished
+2022,12,French Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,14,0.0,Finished
+2022,12,French Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,15,0.0,Finished
+2022,12,French Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,16,0.0,+6 Laps
+2022,12,French Grand Prix,latifi,Nicholas Latifi,Williams,17,0.0,Collision damage
+2022,12,French Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,0.0,Collision damage
+2022,12,French Grand Prix,leclerc,Charles Leclerc,Ferrari,19,0.0,Accident
+2022,12,French Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,20,0.0,Undertray
+2022,13,Hungarian Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,13,Hungarian Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,19.0,Finished
+2022,13,Hungarian Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2022,13,Hungarian Grand Prix,sainz,Carlos Sainz,Ferrari,4,12.0,Finished
+2022,13,Hungarian Grand Prix,perez,Sergio Pérez,Red Bull,5,10.0,Finished
+2022,13,Hungarian Grand Prix,leclerc,Charles Leclerc,Ferrari,6,8.0,Finished
+2022,13,Hungarian Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2022,13,Hungarian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,8,4.0,+1 Lap
+2022,13,Hungarian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,9,2.0,+1 Lap
+2022,13,Hungarian Grand Prix,vettel,Sebastian Vettel,Aston Martin,10,1.0,+1 Lap
+2022,13,Hungarian Grand Prix,stroll,Lance Stroll,Aston Martin,11,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,gasly,Pierre Gasly,AlphaTauri,12,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,13,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,14,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,15,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,albon,Alexander Albon,Williams,17,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,+1 Lap
+2022,13,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,19,0.0,+2 Laps
+2022,13,Hungarian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,20,0.0,Power Unit
+2022,14,Belgian Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,26.0,Finished
+2022,14,Belgian Grand Prix,perez,Sergio Pérez,Red Bull,2,18.0,Finished
+2022,14,Belgian Grand Prix,sainz,Carlos Sainz,Ferrari,3,15.0,Finished
+2022,14,Belgian Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2022,14,Belgian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,5,10.0,Finished
+2022,14,Belgian Grand Prix,leclerc,Charles Leclerc,Ferrari,6,8.0,Finished
+2022,14,Belgian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,7,6.0,Finished
+2022,14,Belgian Grand Prix,vettel,Sebastian Vettel,Aston Martin,8,4.0,Finished
+2022,14,Belgian Grand Prix,gasly,Pierre Gasly,AlphaTauri,9,2.0,Finished
+2022,14,Belgian Grand Prix,albon,Alexander Albon,Williams,10,1.0,Finished
+2022,14,Belgian Grand Prix,stroll,Lance Stroll,Aston Martin,11,0.0,Finished
+2022,14,Belgian Grand Prix,norris,Lando Norris,McLaren,12,0.0,Finished
+2022,14,Belgian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,13,0.0,Finished
+2022,14,Belgian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,14,0.0,Finished
+2022,14,Belgian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,15,0.0,Finished
+2022,14,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,+1 Lap
+2022,14,Belgian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,17,0.0,+1 Lap
+2022,14,Belgian Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,+1 Lap
+2022,14,Belgian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,19,0.0,Accident
+2022,14,Belgian Grand Prix,hamilton,Lewis Hamilton,Mercedes,20,0.0,Collision damage
+2022,15,Dutch Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,26.0,Finished
+2022,15,Dutch Grand Prix,russell,George Russell,Mercedes,2,18.0,Finished
+2022,15,Dutch Grand Prix,leclerc,Charles Leclerc,Ferrari,3,15.0,Finished
+2022,15,Dutch Grand Prix,hamilton,Lewis Hamilton,Mercedes,4,12.0,Finished
+2022,15,Dutch Grand Prix,perez,Sergio Pérez,Red Bull,5,10.0,Finished
+2022,15,Dutch Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,6,8.0,Finished
+2022,15,Dutch Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2022,15,Dutch Grand Prix,sainz,Carlos Sainz,Ferrari,8,4.0,Finished
+2022,15,Dutch Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,9,2.0,Finished
+2022,15,Dutch Grand Prix,stroll,Lance Stroll,Aston Martin,10,1.0,Finished
+2022,15,Dutch Grand Prix,gasly,Pierre Gasly,AlphaTauri,11,0.0,Finished
+2022,15,Dutch Grand Prix,albon,Alexander Albon,Williams,12,0.0,Finished
+2022,15,Dutch Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,13,0.0,Finished
+2022,15,Dutch Grand Prix,vettel,Sebastian Vettel,Aston Martin,14,0.0,Finished
+2022,15,Dutch Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,0.0,Finished
+2022,15,Dutch Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,16,0.0,Finished
+2022,15,Dutch Grand Prix,ricciardo,Daniel Ricciardo,McLaren,17,0.0,Finished
+2022,15,Dutch Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,+1 Lap
+2022,15,Dutch Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,19,0.0,Engine
+2022,15,Dutch Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,20,0.0,Differential
+2022,16,Italian Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,16,Italian Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2022,16,Italian Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2022,16,Italian Grand Prix,sainz,Carlos Sainz,Ferrari,4,12.0,Finished
+2022,16,Italian Grand Prix,hamilton,Lewis Hamilton,Mercedes,5,10.0,Finished
+2022,16,Italian Grand Prix,perez,Sergio Pérez,Red Bull,6,9.0,Finished
+2022,16,Italian Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2022,16,Italian Grand Prix,gasly,Pierre Gasly,AlphaTauri,8,4.0,Finished
+2022,16,Italian Grand Prix,de_vries,Nyck de Vries,Williams,9,2.0,Finished
+2022,16,Italian Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,10,1.0,Finished
+2022,16,Italian Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,11,0.0,Finished
+2022,16,Italian Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,12,0.0,Finished
+2022,16,Italian Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,13,0.0,+1 Lap
+2022,16,Italian Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,14,0.0,+1 Lap
+2022,16,Italian Grand Prix,latifi,Nicholas Latifi,Williams,15,0.0,+1 Lap
+2022,16,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,+1 Lap
+2022,16,Italian Grand Prix,ricciardo,Daniel Ricciardo,McLaren,17,0.0,Oil leak
+2022,16,Italian Grand Prix,stroll,Lance Stroll,Aston Martin,18,0.0,Engine
+2022,16,Italian Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,19,0.0,Water pressure
+2022,16,Italian Grand Prix,vettel,Sebastian Vettel,Aston Martin,20,0.0,Engine
+2022,17,Singapore Grand Prix,perez,Sergio Pérez,Red Bull,1,25.0,Finished
+2022,17,Singapore Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2022,17,Singapore Grand Prix,sainz,Carlos Sainz,Ferrari,3,15.0,Finished
+2022,17,Singapore Grand Prix,norris,Lando Norris,McLaren,4,12.0,Finished
+2022,17,Singapore Grand Prix,ricciardo,Daniel Ricciardo,McLaren,5,10.0,Finished
+2022,17,Singapore Grand Prix,stroll,Lance Stroll,Aston Martin,6,8.0,Finished
+2022,17,Singapore Grand Prix,max_verstappen,Max Verstappen,Red Bull,7,6.0,Finished
+2022,17,Singapore Grand Prix,vettel,Sebastian Vettel,Aston Martin,8,4.0,Finished
+2022,17,Singapore Grand Prix,hamilton,Lewis Hamilton,Mercedes,9,2.0,Finished
+2022,17,Singapore Grand Prix,gasly,Pierre Gasly,AlphaTauri,10,1.0,Finished
+2022,17,Singapore Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,11,0.0,Finished
+2022,17,Singapore Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,0.0,Finished
+2022,17,Singapore Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,13,0.0,+1 Lap
+2022,17,Singapore Grand Prix,russell,George Russell,Mercedes,14,0.0,+2 Laps
+2022,17,Singapore Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,15,0.0,Accident
+2022,17,Singapore Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,16,0.0,Engine
+2022,17,Singapore Grand Prix,albon,Alexander Albon,Williams,17,0.0,Collision damage
+2022,17,Singapore Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,18,0.0,Engine
+2022,17,Singapore Grand Prix,latifi,Nicholas Latifi,Williams,19,0.0,Collision damage
+2022,17,Singapore Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,20,0.0,Collision
+2022,18,Japanese Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,18,Japanese Grand Prix,perez,Sergio Pérez,Red Bull,2,18.0,Finished
+2022,18,Japanese Grand Prix,leclerc,Charles Leclerc,Ferrari,3,15.0,Finished
+2022,18,Japanese Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,4,12.0,Finished
+2022,18,Japanese Grand Prix,hamilton,Lewis Hamilton,Mercedes,5,10.0,Finished
+2022,18,Japanese Grand Prix,vettel,Sebastian Vettel,Aston Martin,6,8.0,Finished
+2022,18,Japanese Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,7,6.0,Finished
+2022,18,Japanese Grand Prix,russell,George Russell,Mercedes,8,4.0,Finished
+2022,18,Japanese Grand Prix,latifi,Nicholas Latifi,Williams,9,2.0,Finished
+2022,18,Japanese Grand Prix,norris,Lando Norris,McLaren,10,1.0,Finished
+2022,18,Japanese Grand Prix,ricciardo,Daniel Ricciardo,McLaren,11,0.0,Finished
+2022,18,Japanese Grand Prix,stroll,Lance Stroll,Aston Martin,12,0.0,Finished
+2022,18,Japanese Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,13,0.0,Finished
+2022,18,Japanese Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,0.0,Finished
+2022,18,Japanese Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,15,0.0,Finished
+2022,18,Japanese Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,16,0.0,Finished
+2022,18,Japanese Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,17,0.0,Finished
+2022,18,Japanese Grand Prix,gasly,Pierre Gasly,AlphaTauri,18,0.0,Finished
+2022,18,Japanese Grand Prix,sainz,Carlos Sainz,Ferrari,19,0.0,Accident
+2022,18,Japanese Grand Prix,albon,Alexander Albon,Williams,20,0.0,Hydraulics
+2022,19,United States Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,19,United States Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2022,19,United States Grand Prix,leclerc,Charles Leclerc,Ferrari,3,15.0,Finished
+2022,19,United States Grand Prix,perez,Sergio Pérez,Red Bull,4,12.0,Finished
+2022,19,United States Grand Prix,russell,George Russell,Mercedes,5,11.0,Finished
+2022,19,United States Grand Prix,norris,Lando Norris,McLaren,6,8.0,Finished
+2022,19,United States Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,7,6.0,Finished
+2022,19,United States Grand Prix,vettel,Sebastian Vettel,Aston Martin,8,4.0,Finished
+2022,19,United States Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,2.0,Finished
+2022,19,United States Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,10,1.0,Finished
+2022,19,United States Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,11,0.0,Finished
+2022,19,United States Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,12,0.0,Finished
+2022,19,United States Grand Prix,albon,Alexander Albon,Williams,13,0.0,Finished
+2022,19,United States Grand Prix,gasly,Pierre Gasly,AlphaTauri,14,0.0,Finished
+2022,19,United States Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,15,0.0,Finished
+2022,19,United States Grand Prix,ricciardo,Daniel Ricciardo,McLaren,16,0.0,Finished
+2022,19,United States Grand Prix,latifi,Nicholas Latifi,Williams,17,0.0,Finished
+2022,19,United States Grand Prix,stroll,Lance Stroll,Aston Martin,18,0.0,Collision
+2022,19,United States Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,19,0.0,Spun off
+2022,19,United States Grand Prix,sainz,Carlos Sainz,Ferrari,20,0.0,Collision damage
+2022,20,Mexico City Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,20,Mexico City Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2022,20,Mexico City Grand Prix,perez,Sergio Pérez,Red Bull,3,15.0,Finished
+2022,20,Mexico City Grand Prix,russell,George Russell,Mercedes,4,13.0,Finished
+2022,20,Mexico City Grand Prix,sainz,Carlos Sainz,Ferrari,5,10.0,Finished
+2022,20,Mexico City Grand Prix,leclerc,Charles Leclerc,Ferrari,6,8.0,Finished
+2022,20,Mexico City Grand Prix,ricciardo,Daniel Ricciardo,McLaren,7,6.0,+1 Lap
+2022,20,Mexico City Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,8,4.0,+1 Lap
+2022,20,Mexico City Grand Prix,norris,Lando Norris,McLaren,9,2.0,+1 Lap
+2022,20,Mexico City Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,10,1.0,+1 Lap
+2022,20,Mexico City Grand Prix,gasly,Pierre Gasly,AlphaTauri,11,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,albon,Alexander Albon,Williams,12,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,13,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,vettel,Sebastian Vettel,Aston Martin,14,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,stroll,Lance Stroll,Aston Martin,15,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,16,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,+1 Lap
+2022,20,Mexico City Grand Prix,latifi,Nicholas Latifi,Williams,18,0.0,+2 Laps
+2022,20,Mexico City Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,19,0.0,Engine
+2022,20,Mexico City Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,20,0.0,Collision damage
+2022,21,São Paulo Grand Prix,russell,George Russell,Mercedes,1,26.0,Finished
+2022,21,São Paulo Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2022,21,São Paulo Grand Prix,sainz,Carlos Sainz,Ferrari,3,15.0,Finished
+2022,21,São Paulo Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2022,21,São Paulo Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,5,10.0,Finished
+2022,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,Red Bull,6,8.0,Finished
+2022,21,São Paulo Grand Prix,perez,Sergio Pérez,Red Bull,7,6.0,Finished
+2022,21,São Paulo Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,8,4.0,Finished
+2022,21,São Paulo Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,9,2.0,Finished
+2022,21,São Paulo Grand Prix,stroll,Lance Stroll,Aston Martin,10,1.0,Finished
+2022,21,São Paulo Grand Prix,vettel,Sebastian Vettel,Aston Martin,11,0.0,Finished
+2022,21,São Paulo Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,12,0.0,Finished
+2022,21,São Paulo Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,13,0.0,Finished
+2022,21,São Paulo Grand Prix,gasly,Pierre Gasly,AlphaTauri,14,0.0,Finished
+2022,21,São Paulo Grand Prix,albon,Alexander Albon,Williams,15,0.0,Finished
+2022,21,São Paulo Grand Prix,latifi,Nicholas Latifi,Williams,16,0.0,Finished
+2022,21,São Paulo Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,17,0.0,+1 Lap
+2022,21,São Paulo Grand Prix,norris,Lando Norris,McLaren,18,0.0,Gearbox
+2022,21,São Paulo Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,0.0,Collision
+2022,21,São Paulo Grand Prix,ricciardo,Daniel Ricciardo,McLaren,20,0.0,Collision
+2022,22,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2022,22,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2022,22,Abu Dhabi Grand Prix,perez,Sergio Pérez,Red Bull,3,15.0,Finished
+2022,22,Abu Dhabi Grand Prix,sainz,Carlos Sainz,Ferrari,4,12.0,Finished
+2022,22,Abu Dhabi Grand Prix,russell,George Russell,Mercedes,5,10.0,Finished
+2022,22,Abu Dhabi Grand Prix,norris,Lando Norris,McLaren,6,9.0,Finished
+2022,22,Abu Dhabi Grand Prix,ocon,Esteban Ocon,Alpine F1 Team,7,6.0,Finished
+2022,22,Abu Dhabi Grand Prix,stroll,Lance Stroll,Aston Martin,8,4.0,Finished
+2022,22,Abu Dhabi Grand Prix,ricciardo,Daniel Ricciardo,McLaren,9,2.0,Finished
+2022,22,Abu Dhabi Grand Prix,vettel,Sebastian Vettel,Aston Martin,10,1.0,Finished
+2022,22,Abu Dhabi Grand Prix,tsunoda,Yuki Tsunoda,AlphaTauri,11,0.0,Finished
+2022,22,Abu Dhabi Grand Prix,zhou,Guanyu Zhou,Alfa Romeo,12,0.0,+1 Lap
+2022,22,Abu Dhabi Grand Prix,albon,Alexander Albon,Williams,13,0.0,+1 Lap
+2022,22,Abu Dhabi Grand Prix,gasly,Pierre Gasly,AlphaTauri,14,0.0,+1 Lap
+2022,22,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,Alfa Romeo,15,0.0,+1 Lap
+2022,22,Abu Dhabi Grand Prix,mick_schumacher,Mick Schumacher,Haas F1 Team,16,0.0,+1 Lap
+2022,22,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,+1 Lap
+2022,22,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,Mercedes,18,0.0,Hydraulics
+2022,22,Abu Dhabi Grand Prix,latifi,Nicholas Latifi,Williams,19,0.0,Collision damage
+2022,22,Abu Dhabi Grand Prix,alonso,Fernando Alonso,Alpine F1 Team,20,0.0,Water leak

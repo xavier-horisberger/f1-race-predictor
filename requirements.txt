@@ -1,10 +1,6 @@
-# No fixed versions in the initial skeleton; lock after verifying environments.
-numpy
-pandas
-matplotlib
-scikit-learn
 fastf1
+pandas
+scikit-learn
+matplotlib
+seaborn
 jupyterlab
-ipykernel
-pytest
-requests

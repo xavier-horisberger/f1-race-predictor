@@ -1,0 +1,421 @@
+Season,Round,GrandPrix,DriverId,FullName,TeamName,Position,Points,Status
+2018,1,Australian Grand Prix,vettel,Sebastian Vettel,Ferrari,1,25.0,Finished
+2018,1,Australian Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2018,1,Australian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,1,Australian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,1,Australian Grand Prix,alonso,Fernando Alonso,McLaren,5,10.0,Finished
+2018,1,Australian Grand Prix,max_verstappen,Max Verstappen,Red Bull,6,8.0,Finished
+2018,1,Australian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,7,6.0,Finished
+2018,1,Australian Grand Prix,bottas,Valtteri Bottas,Mercedes,8,4.0,Finished
+2018,1,Australian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,9,2.0,Finished
+2018,1,Australian Grand Prix,sainz,Carlos Sainz,Renault,10,1.0,Finished
+2018,1,Australian Grand Prix,perez,Sergio Pérez,Force India,11,0.0,Finished
+2018,1,Australian Grand Prix,ocon,Esteban Ocon,Force India,12,0.0,Finished
+2018,1,Australian Grand Prix,leclerc,Charles Leclerc,Sauber,13,0.0,Finished
+2018,1,Australian Grand Prix,stroll,Lance Stroll,Williams,14,0.0,Finished
+2018,1,Australian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,15,0.0,+1 Lap
+2018,1,Australian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,Wheel
+2018,1,Australian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,0.0,Wheel
+2018,1,Australian Grand Prix,gasly,Pierre Gasly,Toro Rosso,18,0.0,Engine
+2018,1,Australian Grand Prix,ericsson,Marcus Ericsson,Sauber,19,0.0,Steering
+2018,1,Australian Grand Prix,sirotkin,Sergey Sirotkin,Williams,20,0.0,Brakes
+2018,2,Bahrain Grand Prix,vettel,Sebastian Vettel,Ferrari,1,25.0,Finished
+2018,2,Bahrain Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,2,Bahrain Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2018,2,Bahrain Grand Prix,gasly,Pierre Gasly,Toro Rosso,4,12.0,Finished
+2018,2,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,10.0,Finished
+2018,2,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,Renault,6,8.0,Finished
+2018,2,Bahrain Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,+1 Lap
+2018,2,Bahrain Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,8,4.0,+1 Lap
+2018,2,Bahrain Grand Prix,ericsson,Marcus Ericsson,Sauber,9,2.0,+1 Lap
+2018,2,Bahrain Grand Prix,ocon,Esteban Ocon,Force India,10,1.0,+1 Lap
+2018,2,Bahrain Grand Prix,sainz,Carlos Sainz,Renault,11,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,leclerc,Charles Leclerc,Sauber,12,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,13,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,stroll,Lance Stroll,Williams,14,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,sirotkin,Sergey Sirotkin,Williams,15,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,perez,Sergio Pérez,Force India,16,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,17,0.0,+1 Lap
+2018,2,Bahrain Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,18,0.0,Wheel
+2018,2,Bahrain Grand Prix,max_verstappen,Max Verstappen,Red Bull,19,0.0,Puncture
+2018,2,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,20,0.0,Electrical
+2018,3,Chinese Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,1,25.0,Finished
+2018,3,Chinese Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,3,Chinese Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,3,Chinese Grand Prix,hamilton,Lewis Hamilton,Mercedes,4,12.0,Finished
+2018,3,Chinese Grand Prix,max_verstappen,Max Verstappen,Red Bull,5,10.0,Finished
+2018,3,Chinese Grand Prix,hulkenberg,Nico Hülkenberg,Renault,6,8.0,Finished
+2018,3,Chinese Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,Finished
+2018,3,Chinese Grand Prix,vettel,Sebastian Vettel,Ferrari,8,4.0,Finished
+2018,3,Chinese Grand Prix,sainz,Carlos Sainz,Renault,9,2.0,Finished
+2018,3,Chinese Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,1.0,Finished
+2018,3,Chinese Grand Prix,ocon,Esteban Ocon,Force India,11,0.0,Finished
+2018,3,Chinese Grand Prix,perez,Sergio Pérez,Force India,12,0.0,Finished
+2018,3,Chinese Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,13,0.0,Finished
+2018,3,Chinese Grand Prix,stroll,Lance Stroll,Williams,14,0.0,Finished
+2018,3,Chinese Grand Prix,sirotkin,Sergey Sirotkin,Williams,15,0.0,Finished
+2018,3,Chinese Grand Prix,ericsson,Marcus Ericsson,Sauber,16,0.0,Finished
+2018,3,Chinese Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,17,0.0,Finished
+2018,3,Chinese Grand Prix,gasly,Pierre Gasly,Toro Rosso,18,0.0,Finished
+2018,3,Chinese Grand Prix,leclerc,Charles Leclerc,Sauber,19,0.0,Finished
+2018,3,Chinese Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,20,0.0,Collision damage
+2018,4,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,4,Azerbaijan Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,2,18.0,Finished
+2018,4,Azerbaijan Grand Prix,perez,Sergio Pérez,Force India,3,15.0,Finished
+2018,4,Azerbaijan Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2018,4,Azerbaijan Grand Prix,sainz,Carlos Sainz,Renault,5,10.0,Finished
+2018,4,Azerbaijan Grand Prix,leclerc,Charles Leclerc,Sauber,6,8.0,Finished
+2018,4,Azerbaijan Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,Finished
+2018,4,Azerbaijan Grand Prix,stroll,Lance Stroll,Williams,8,4.0,Finished
+2018,4,Azerbaijan Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,9,2.0,Finished
+2018,4,Azerbaijan Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,10,1.0,Finished
+2018,4,Azerbaijan Grand Prix,ericsson,Marcus Ericsson,Sauber,11,0.0,Finished
+2018,4,Azerbaijan Grand Prix,gasly,Pierre Gasly,Toro Rosso,12,0.0,Finished
+2018,4,Azerbaijan Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,0.0,Finished
+2018,4,Azerbaijan Grand Prix,bottas,Valtteri Bottas,Mercedes,14,0.0,Puncture
+2018,4,Azerbaijan Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,15,0.0,Accident
+2018,4,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,Red Bull,16,0.0,Collision
+2018,4,Azerbaijan Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,17,0.0,Collision
+2018,4,Azerbaijan Grand Prix,hulkenberg,Nico Hülkenberg,Renault,18,0.0,Accident
+2018,4,Azerbaijan Grand Prix,ocon,Esteban Ocon,Force India,19,0.0,Collision
+2018,4,Azerbaijan Grand Prix,sirotkin,Sergey Sirotkin,Williams,20,0.0,Collision
+2018,5,Spanish Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,5,Spanish Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,5,Spanish Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2018,5,Spanish Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2018,5,Spanish Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,5,10.0,Finished
+2018,5,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,6,8.0,+1 Lap
+2018,5,Spanish Grand Prix,sainz,Carlos Sainz,Renault,7,6.0,+1 Lap
+2018,5,Spanish Grand Prix,alonso,Fernando Alonso,McLaren,8,4.0,+1 Lap
+2018,5,Spanish Grand Prix,perez,Sergio Pérez,Force India,9,2.0,+2 Laps
+2018,5,Spanish Grand Prix,leclerc,Charles Leclerc,Sauber,10,1.0,+2 Laps
+2018,5,Spanish Grand Prix,stroll,Lance Stroll,Williams,11,0.0,+2 Laps
+2018,5,Spanish Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,12,0.0,+2 Laps
+2018,5,Spanish Grand Prix,ericsson,Marcus Ericsson,Sauber,13,0.0,+2 Laps
+2018,5,Spanish Grand Prix,sirotkin,Sergey Sirotkin,Williams,14,0.0,+3 Laps
+2018,5,Spanish Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,15,0.0,Gearbox
+2018,5,Spanish Grand Prix,ocon,Esteban Ocon,Force India,16,0.0,Oil leak
+2018,5,Spanish Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,17,0.0,Turbo
+2018,5,Spanish Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,18,0.0,Collision
+2018,5,Spanish Grand Prix,gasly,Pierre Gasly,Toro Rosso,19,0.0,Collision
+2018,5,Spanish Grand Prix,hulkenberg,Nico Hülkenberg,Renault,20,0.0,Collision
+2018,6,Monaco Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,1,25.0,Finished
+2018,6,Monaco Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2018,6,Monaco Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2018,6,Monaco Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,4,12.0,Finished
+2018,6,Monaco Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,Finished
+2018,6,Monaco Grand Prix,ocon,Esteban Ocon,Force India,6,8.0,Finished
+2018,6,Monaco Grand Prix,gasly,Pierre Gasly,Toro Rosso,7,6.0,Finished
+2018,6,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,Renault,8,4.0,Finished
+2018,6,Monaco Grand Prix,max_verstappen,Max Verstappen,Red Bull,9,2.0,Finished
+2018,6,Monaco Grand Prix,sainz,Carlos Sainz,Renault,10,1.0,Finished
+2018,6,Monaco Grand Prix,ericsson,Marcus Ericsson,Sauber,11,0.0,Finished
+2018,6,Monaco Grand Prix,perez,Sergio Pérez,Force India,12,0.0,Finished
+2018,6,Monaco Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,0.0,Finished
+2018,6,Monaco Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,14,0.0,+1 Lap
+2018,6,Monaco Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,15,0.0,+1 Lap
+2018,6,Monaco Grand Prix,sirotkin,Sergey Sirotkin,Williams,16,0.0,+1 Lap
+2018,6,Monaco Grand Prix,stroll,Lance Stroll,Williams,17,0.0,+2 Laps
+2018,6,Monaco Grand Prix,leclerc,Charles Leclerc,Sauber,18,0.0,Collision
+2018,6,Monaco Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,19,0.0,Collision
+2018,6,Monaco Grand Prix,alonso,Fernando Alonso,McLaren,20,0.0,Gearbox
+2018,7,Canadian Grand Prix,vettel,Sebastian Vettel,Ferrari,1,25.0,Finished
+2018,7,Canadian Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,7,Canadian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2018,7,Canadian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,7,Canadian Grand Prix,hamilton,Lewis Hamilton,Mercedes,5,10.0,Finished
+2018,7,Canadian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,6,8.0,Finished
+2018,7,Canadian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,7,6.0,+1 Lap
+2018,7,Canadian Grand Prix,sainz,Carlos Sainz,Renault,8,4.0,+1 Lap
+2018,7,Canadian Grand Prix,ocon,Esteban Ocon,Force India,9,2.0,+1 Lap
+2018,7,Canadian Grand Prix,leclerc,Charles Leclerc,Sauber,10,1.0,+1 Lap
+2018,7,Canadian Grand Prix,gasly,Pierre Gasly,Toro Rosso,11,0.0,+1 Lap
+2018,7,Canadian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,12,0.0,+1 Lap
+2018,7,Canadian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,0.0,+1 Lap
+2018,7,Canadian Grand Prix,perez,Sergio Pérez,Force India,14,0.0,+1 Lap
+2018,7,Canadian Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+2 Laps
+2018,7,Canadian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,16,0.0,+2 Laps
+2018,7,Canadian Grand Prix,sirotkin,Sergey Sirotkin,Williams,17,0.0,+2 Laps
+2018,7,Canadian Grand Prix,alonso,Fernando Alonso,McLaren,18,0.0,Exhaust
+2018,7,Canadian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,19,0.0,Collision
+2018,7,Canadian Grand Prix,stroll,Lance Stroll,Williams,20,0.0,Collision
+2018,8,French Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,8,French Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2018,8,French Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,8,French Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,8,French Grand Prix,vettel,Sebastian Vettel,Ferrari,5,10.0,Finished
+2018,8,French Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,6,8.0,Finished
+2018,8,French Grand Prix,bottas,Valtteri Bottas,Mercedes,7,6.0,Finished
+2018,8,French Grand Prix,sainz,Carlos Sainz,Renault,8,4.0,Finished
+2018,8,French Grand Prix,hulkenberg,Nico Hülkenberg,Renault,9,2.0,Finished
+2018,8,French Grand Prix,leclerc,Charles Leclerc,Sauber,10,1.0,Finished
+2018,8,French Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,11,0.0,+1 Lap
+2018,8,French Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,12,0.0,+1 Lap
+2018,8,French Grand Prix,ericsson,Marcus Ericsson,Sauber,13,0.0,+1 Lap
+2018,8,French Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,14,0.0,+1 Lap
+2018,8,French Grand Prix,sirotkin,Sergey Sirotkin,Williams,15,0.0,+1 Lap
+2018,8,French Grand Prix,alonso,Fernando Alonso,McLaren,16,0.0,Wheel
+2018,8,French Grand Prix,stroll,Lance Stroll,Williams,17,0.0,Puncture
+2018,8,French Grand Prix,perez,Sergio Pérez,Force India,18,0.0,Engine
+2018,8,French Grand Prix,ocon,Esteban Ocon,Force India,19,0.0,Collision
+2018,8,French Grand Prix,gasly,Pierre Gasly,Toro Rosso,20,0.0,Collision
+2018,9,Austrian Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2018,9,Austrian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,2,18.0,Finished
+2018,9,Austrian Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2018,9,Austrian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,4,12.0,+1 Lap
+2018,9,Austrian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,10.0,+1 Lap
+2018,9,Austrian Grand Prix,ocon,Esteban Ocon,Force India,6,8.0,+1 Lap
+2018,9,Austrian Grand Prix,perez,Sergio Pérez,Force India,7,6.0,+1 Lap
+2018,9,Austrian Grand Prix,alonso,Fernando Alonso,McLaren,8,4.0,+1 Lap
+2018,9,Austrian Grand Prix,leclerc,Charles Leclerc,Sauber,9,2.0,+1 Lap
+2018,9,Austrian Grand Prix,ericsson,Marcus Ericsson,Sauber,10,1.0,+1 Lap
+2018,9,Austrian Grand Prix,gasly,Pierre Gasly,Toro Rosso,11,0.0,+1 Lap
+2018,9,Austrian Grand Prix,sainz,Carlos Sainz,Renault,12,0.0,+1 Lap
+2018,9,Austrian Grand Prix,sirotkin,Sergey Sirotkin,Williams,13,0.0,+2 Laps
+2018,9,Austrian Grand Prix,stroll,Lance Stroll,Williams,14,0.0,+2 Laps
+2018,9,Austrian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,15,0.0,Collision damage
+2018,9,Austrian Grand Prix,hamilton,Lewis Hamilton,Mercedes,16,0.0,Fuel pressure
+2018,9,Austrian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,17,0.0,Hydraulics
+2018,9,Austrian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,18,0.0,Exhaust
+2018,9,Austrian Grand Prix,bottas,Valtteri Bottas,Mercedes,19,0.0,Hydraulics
+2018,9,Austrian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,20,0.0,Engine
+2018,10,British Grand Prix,vettel,Sebastian Vettel,Ferrari,1,25.0,Finished
+2018,10,British Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2018,10,British Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,10,British Grand Prix,bottas,Valtteri Bottas,Mercedes,4,12.0,Finished
+2018,10,British Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,5,10.0,Finished
+2018,10,British Grand Prix,hulkenberg,Nico Hülkenberg,Renault,6,8.0,Finished
+2018,10,British Grand Prix,ocon,Esteban Ocon,Force India,7,6.0,Finished
+2018,10,British Grand Prix,alonso,Fernando Alonso,McLaren,8,4.0,Finished
+2018,10,British Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,2.0,Finished
+2018,10,British Grand Prix,perez,Sergio Pérez,Force India,10,1.0,Finished
+2018,10,British Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,11,0.0,Finished
+2018,10,British Grand Prix,stroll,Lance Stroll,Williams,12,0.0,Finished
+2018,10,British Grand Prix,gasly,Pierre Gasly,Toro Rosso,13,0.0,Finished
+2018,10,British Grand Prix,sirotkin,Sergey Sirotkin,Williams,14,0.0,Finished
+2018,10,British Grand Prix,max_verstappen,Max Verstappen,Red Bull,15,0.0,Brakes
+2018,10,British Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,Collision
+2018,10,British Grand Prix,sainz,Carlos Sainz,Renault,17,0.0,Collision
+2018,10,British Grand Prix,ericsson,Marcus Ericsson,Sauber,18,0.0,Accident
+2018,10,British Grand Prix,leclerc,Charles Leclerc,Sauber,19,0.0,Tyre
+2018,10,British Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,20,0.0,Power Unit
+2018,11,German Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,11,German Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,11,German Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,11,German Grand Prix,max_verstappen,Max Verstappen,Red Bull,4,12.0,Finished
+2018,11,German Grand Prix,hulkenberg,Nico Hülkenberg,Renault,5,10.0,Finished
+2018,11,German Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,6,8.0,Finished
+2018,11,German Grand Prix,perez,Sergio Pérez,Force India,7,6.0,Finished
+2018,11,German Grand Prix,ocon,Esteban Ocon,Force India,8,4.0,Finished
+2018,11,German Grand Prix,ericsson,Marcus Ericsson,Sauber,9,2.0,Finished
+2018,11,German Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,10,1.0,Finished
+2018,11,German Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,11,0.0,Finished
+2018,11,German Grand Prix,sainz,Carlos Sainz,Renault,12,0.0,Finished
+2018,11,German Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,13,0.0,Finished
+2018,11,German Grand Prix,gasly,Pierre Gasly,Toro Rosso,14,0.0,+1 Lap
+2018,11,German Grand Prix,leclerc,Charles Leclerc,Sauber,15,0.0,+1 Lap
+2018,11,German Grand Prix,alonso,Fernando Alonso,McLaren,16,0.0,Retired
+2018,11,German Grand Prix,stroll,Lance Stroll,Williams,17,0.0,Engine
+2018,11,German Grand Prix,vettel,Sebastian Vettel,Ferrari,18,0.0,Accident
+2018,11,German Grand Prix,sirotkin,Sergey Sirotkin,Williams,19,0.0,Engine
+2018,11,German Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,20,0.0,Engine
+2018,12,Hungarian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,12,Hungarian Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2018,12,Hungarian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,12,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,12,Hungarian Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,Finished
+2018,12,Hungarian Grand Prix,gasly,Pierre Gasly,Toro Rosso,6,8.0,Finished
+2018,12,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,7,6.0,+1 Lap
+2018,12,Hungarian Grand Prix,alonso,Fernando Alonso,McLaren,8,4.0,+1 Lap
+2018,12,Hungarian Grand Prix,sainz,Carlos Sainz,Renault,9,2.0,+1 Lap
+2018,12,Hungarian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,10,1.0,+1 Lap
+2018,12,Hungarian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,11,0.0,+1 Lap
+2018,12,Hungarian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,12,0.0,+1 Lap
+2018,12,Hungarian Grand Prix,ocon,Esteban Ocon,Force India,13,0.0,+1 Lap
+2018,12,Hungarian Grand Prix,perez,Sergio Pérez,Force India,14,0.0,+1 Lap
+2018,12,Hungarian Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+2 Laps
+2018,12,Hungarian Grand Prix,sirotkin,Sergey Sirotkin,Williams,16,0.0,+2 Laps
+2018,12,Hungarian Grand Prix,stroll,Lance Stroll,Williams,17,0.0,+2 Laps
+2018,12,Hungarian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,18,0.0,Gearbox
+2018,12,Hungarian Grand Prix,max_verstappen,Max Verstappen,Red Bull,19,0.0,Power loss
+2018,12,Hungarian Grand Prix,leclerc,Charles Leclerc,Sauber,20,0.0,Suspension
+2018,13,Belgian Grand Prix,vettel,Sebastian Vettel,Ferrari,1,25.0,Finished
+2018,13,Belgian Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2018,13,Belgian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2018,13,Belgian Grand Prix,bottas,Valtteri Bottas,Mercedes,4,12.0,Finished
+2018,13,Belgian Grand Prix,perez,Sergio Pérez,Force India,5,10.0,Finished
+2018,13,Belgian Grand Prix,ocon,Esteban Ocon,Force India,6,8.0,Finished
+2018,13,Belgian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,7,6.0,Finished
+2018,13,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,4.0,Finished
+2018,13,Belgian Grand Prix,gasly,Pierre Gasly,Toro Rosso,9,2.0,Finished
+2018,13,Belgian Grand Prix,ericsson,Marcus Ericsson,Sauber,10,1.0,+1 Lap
+2018,13,Belgian Grand Prix,sainz,Carlos Sainz,Renault,11,0.0,+1 Lap
+2018,13,Belgian Grand Prix,sirotkin,Sergey Sirotkin,Williams,12,0.0,+1 Lap
+2018,13,Belgian Grand Prix,stroll,Lance Stroll,Williams,13,0.0,+1 Lap
+2018,13,Belgian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,14,0.0,+1 Lap
+2018,13,Belgian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,15,0.0,+1 Lap
+2018,13,Belgian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,16,0.0,Retired
+2018,13,Belgian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,17,0.0,Brakes
+2018,13,Belgian Grand Prix,leclerc,Charles Leclerc,Sauber,18,0.0,Accident
+2018,13,Belgian Grand Prix,alonso,Fernando Alonso,McLaren,19,0.0,Accident
+2018,13,Belgian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,20,0.0,Accident
+2018,14,Italian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,14,Italian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,2,18.0,Finished
+2018,14,Italian Grand Prix,bottas,Valtteri Bottas,Mercedes,3,15.0,Finished
+2018,14,Italian Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2018,14,Italian Grand Prix,max_verstappen,Max Verstappen,Red Bull,5,10.0,Finished
+2018,14,Italian Grand Prix,ocon,Esteban Ocon,Force India,6,8.0,Finished
+2018,14,Italian Grand Prix,perez,Sergio Pérez,Force India,7,6.0,Finished
+2018,14,Italian Grand Prix,sainz,Carlos Sainz,Renault,8,4.0,Finished
+2018,14,Italian Grand Prix,stroll,Lance Stroll,Williams,9,2.0,+1 Lap
+2018,14,Italian Grand Prix,sirotkin,Sergey Sirotkin,Williams,10,1.0,+1 Lap
+2018,14,Italian Grand Prix,leclerc,Charles Leclerc,Sauber,11,0.0,+1 Lap
+2018,14,Italian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,12,0.0,+1 Lap
+2018,14,Italian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,13,0.0,+1 Lap
+2018,14,Italian Grand Prix,gasly,Pierre Gasly,Toro Rosso,14,0.0,+1 Lap
+2018,14,Italian Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+1 Lap
+2018,14,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,0.0,+1 Lap
+2018,14,Italian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,17,0.0,Engine
+2018,14,Italian Grand Prix,alonso,Fernando Alonso,McLaren,18,0.0,Engine
+2018,14,Italian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,19,0.0,Brakes
+2018,14,Italian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,20,0.0,Disqualified
+2018,15,Singapore Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,15,Singapore Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2018,15,Singapore Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2018,15,Singapore Grand Prix,bottas,Valtteri Bottas,Mercedes,4,12.0,Finished
+2018,15,Singapore Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,5,10.0,Finished
+2018,15,Singapore Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,6,8.0,Finished
+2018,15,Singapore Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,Finished
+2018,15,Singapore Grand Prix,sainz,Carlos Sainz,Renault,8,4.0,+1 Lap
+2018,15,Singapore Grand Prix,leclerc,Charles Leclerc,Sauber,9,2.0,+1 Lap
+2018,15,Singapore Grand Prix,hulkenberg,Nico Hülkenberg,Renault,10,1.0,+1 Lap
+2018,15,Singapore Grand Prix,ericsson,Marcus Ericsson,Sauber,11,0.0,+1 Lap
+2018,15,Singapore Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,12,0.0,+1 Lap
+2018,15,Singapore Grand Prix,gasly,Pierre Gasly,Toro Rosso,13,0.0,+1 Lap
+2018,15,Singapore Grand Prix,stroll,Lance Stroll,Williams,14,0.0,+1 Lap
+2018,15,Singapore Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,15,0.0,+1 Lap
+2018,15,Singapore Grand Prix,perez,Sergio Pérez,Force India,16,0.0,+1 Lap
+2018,15,Singapore Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,17,0.0,+1 Lap
+2018,15,Singapore Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,0.0,+2 Laps
+2018,15,Singapore Grand Prix,sirotkin,Sergey Sirotkin,Williams,19,0.0,+2 Laps
+2018,15,Singapore Grand Prix,ocon,Esteban Ocon,Force India,20,0.0,Collision
+2018,16,Russian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,16,Russian Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,16,Russian Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2018,16,Russian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,4,12.0,Finished
+2018,16,Russian Grand Prix,max_verstappen,Max Verstappen,Red Bull,5,10.0,Finished
+2018,16,Russian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,6,8.0,Finished
+2018,16,Russian Grand Prix,leclerc,Charles Leclerc,Sauber,7,6.0,Finished
+2018,16,Russian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,4.0,+1 Lap
+2018,16,Russian Grand Prix,ocon,Esteban Ocon,Force India,9,2.0,+1 Lap
+2018,16,Russian Grand Prix,perez,Sergio Pérez,Force India,10,1.0,+1 Lap
+2018,16,Russian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,11,0.0,+1 Lap
+2018,16,Russian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,12,0.0,+1 Lap
+2018,16,Russian Grand Prix,ericsson,Marcus Ericsson,Sauber,13,0.0,+1 Lap
+2018,16,Russian Grand Prix,alonso,Fernando Alonso,McLaren,14,0.0,+1 Lap
+2018,16,Russian Grand Prix,stroll,Lance Stroll,Williams,15,0.0,+1 Lap
+2018,16,Russian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,16,0.0,+2 Laps
+2018,16,Russian Grand Prix,sainz,Carlos Sainz,Renault,17,0.0,+2 Laps
+2018,16,Russian Grand Prix,sirotkin,Sergey Sirotkin,Williams,18,0.0,+2 Laps
+2018,16,Russian Grand Prix,gasly,Pierre Gasly,Toro Rosso,19,0.0,Brakes
+2018,16,Russian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,20,0.0,Brakes
+2018,17,Japanese Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,17,Japanese Grand Prix,bottas,Valtteri Bottas,Mercedes,2,18.0,Finished
+2018,17,Japanese Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2018,17,Japanese Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,17,Japanese Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,5,10.0,Finished
+2018,17,Japanese Grand Prix,vettel,Sebastian Vettel,Ferrari,6,8.0,Finished
+2018,17,Japanese Grand Prix,perez,Sergio Pérez,Force India,7,6.0,Finished
+2018,17,Japanese Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,8,4.0,Finished
+2018,17,Japanese Grand Prix,ocon,Esteban Ocon,Force India,9,2.0,Finished
+2018,17,Japanese Grand Prix,sainz,Carlos Sainz,Renault,10,1.0,+1 Lap
+2018,17,Japanese Grand Prix,gasly,Pierre Gasly,Toro Rosso,11,0.0,+1 Lap
+2018,17,Japanese Grand Prix,ericsson,Marcus Ericsson,Sauber,12,0.0,+1 Lap
+2018,17,Japanese Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,13,0.0,+1 Lap
+2018,17,Japanese Grand Prix,alonso,Fernando Alonso,McLaren,14,0.0,+1 Lap
+2018,17,Japanese Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,15,0.0,+1 Lap
+2018,17,Japanese Grand Prix,sirotkin,Sergey Sirotkin,Williams,16,0.0,+1 Lap
+2018,17,Japanese Grand Prix,stroll,Lance Stroll,Williams,17,0.0,+1 Lap
+2018,17,Japanese Grand Prix,leclerc,Charles Leclerc,Sauber,18,0.0,Mechanical
+2018,17,Japanese Grand Prix,hulkenberg,Nico Hülkenberg,Renault,19,0.0,Engine
+2018,17,Japanese Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,0.0,Collision damage
+2018,18,United States Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,1,25.0,Finished
+2018,18,United States Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2018,18,United States Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2018,18,United States Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2018,18,United States Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,Finished
+2018,18,United States Grand Prix,hulkenberg,Nico Hülkenberg,Renault,6,8.0,Finished
+2018,18,United States Grand Prix,sainz,Carlos Sainz,Renault,7,6.0,Finished
+2018,18,United States Grand Prix,perez,Sergio Pérez,Force India,8,4.0,Finished
+2018,18,United States Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,9,2.0,+1 Lap
+2018,18,United States Grand Prix,ericsson,Marcus Ericsson,Sauber,10,1.0,+1 Lap
+2018,18,United States Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,11,0.0,+1 Lap
+2018,18,United States Grand Prix,gasly,Pierre Gasly,Toro Rosso,12,0.0,+1 Lap
+2018,18,United States Grand Prix,sirotkin,Sergey Sirotkin,Williams,13,0.0,+1 Lap
+2018,18,United States Grand Prix,stroll,Lance Stroll,Williams,14,0.0,+2 Laps
+2018,18,United States Grand Prix,leclerc,Charles Leclerc,Sauber,15,0.0,Collision damage
+2018,18,United States Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,16,0.0,Battery
+2018,18,United States Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,17,0.0,Collision damage
+2018,18,United States Grand Prix,alonso,Fernando Alonso,McLaren,18,0.0,Collision
+2018,18,United States Grand Prix,ocon,Esteban Ocon,Force India,19,0.0,Disqualified
+2018,18,United States Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,0.0,Disqualified
+2018,19,Mexican Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2018,19,Mexican Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2018,19,Mexican Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,19,Mexican Grand Prix,hamilton,Lewis Hamilton,Mercedes,4,12.0,Finished
+2018,19,Mexican Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,+1 Lap
+2018,19,Mexican Grand Prix,hulkenberg,Nico Hülkenberg,Renault,6,8.0,+2 Laps
+2018,19,Mexican Grand Prix,leclerc,Charles Leclerc,Sauber,7,6.0,+2 Laps
+2018,19,Mexican Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,8,4.0,+2 Laps
+2018,19,Mexican Grand Prix,ericsson,Marcus Ericsson,Sauber,9,2.0,+2 Laps
+2018,19,Mexican Grand Prix,gasly,Pierre Gasly,Toro Rosso,10,1.0,+2 Laps
+2018,19,Mexican Grand Prix,ocon,Esteban Ocon,Force India,11,0.0,+2 Laps
+2018,19,Mexican Grand Prix,stroll,Lance Stroll,Williams,12,0.0,+2 Laps
+2018,19,Mexican Grand Prix,sirotkin,Sergey Sirotkin,Williams,13,0.0,+2 Laps
+2018,19,Mexican Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,14,0.0,+2 Laps
+2018,19,Mexican Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,0.0,+2 Laps
+2018,19,Mexican Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,16,0.0,+3 Laps
+2018,19,Mexican Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,17,0.0,Engine
+2018,19,Mexican Grand Prix,perez,Sergio Pérez,Force India,18,0.0,Brakes
+2018,19,Mexican Grand Prix,sainz,Carlos Sainz,Renault,19,0.0,Suspension
+2018,19,Mexican Grand Prix,alonso,Fernando Alonso,McLaren,20,0.0,Engine
+2018,20,Brazilian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,20,Brazilian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2018,20,Brazilian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2018,20,Brazilian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,20,Brazilian Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,Finished
+2018,20,Brazilian Grand Prix,vettel,Sebastian Vettel,Ferrari,6,8.0,Finished
+2018,20,Brazilian Grand Prix,leclerc,Charles Leclerc,Sauber,7,6.0,Finished
+2018,20,Brazilian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,8,4.0,Finished
+2018,20,Brazilian Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,2.0,Finished
+2018,20,Brazilian Grand Prix,perez,Sergio Pérez,Force India,10,1.0,+1 Lap
+2018,20,Brazilian Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,11,0.0,+1 Lap
+2018,20,Brazilian Grand Prix,sainz,Carlos Sainz,Renault,12,0.0,+1 Lap
+2018,20,Brazilian Grand Prix,gasly,Pierre Gasly,Toro Rosso,13,0.0,+1 Lap
+2018,20,Brazilian Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,14,0.0,+1 Lap
+2018,20,Brazilian Grand Prix,ocon,Esteban Ocon,Force India,15,0.0,+1 Lap
+2018,20,Brazilian Grand Prix,sirotkin,Sergey Sirotkin,Williams,16,0.0,+2 Laps
+2018,20,Brazilian Grand Prix,alonso,Fernando Alonso,McLaren,17,0.0,+2 Laps
+2018,20,Brazilian Grand Prix,stroll,Lance Stroll,Williams,18,0.0,+2 Laps
+2018,20,Brazilian Grand Prix,hulkenberg,Nico Hülkenberg,Renault,19,0.0,Overheating
+2018,20,Brazilian Grand Prix,ericsson,Marcus Ericsson,Sauber,20,0.0,Collision
+2018,21,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2018,21,Abu Dhabi Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2018,21,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2018,21,Abu Dhabi Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2018,21,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,Mercedes,5,10.0,Finished
+2018,21,Abu Dhabi Grand Prix,sainz,Carlos Sainz,Renault,6,8.0,Finished
+2018,21,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,Sauber,7,6.0,Finished
+2018,21,Abu Dhabi Grand Prix,perez,Sergio Pérez,Force India,8,4.0,Finished
+2018,21,Abu Dhabi Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,9,2.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,1.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,alonso,Fernando Alonso,McLaren,11,0.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,brendon_hartley,Brendon Hartley,Toro Rosso,12,0.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,stroll,Lance Stroll,Williams,13,0.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,14,0.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,sirotkin,Sergey Sirotkin,Williams,15,0.0,+1 Lap
+2018,21,Abu Dhabi Grand Prix,gasly,Pierre Gasly,Toro Rosso,16,0.0,Engine
+2018,21,Abu Dhabi Grand Prix,ocon,Esteban Ocon,Force India,17,0.0,Engine
+2018,21,Abu Dhabi Grand Prix,ericsson,Marcus Ericsson,Sauber,18,0.0,Power loss
+2018,21,Abu Dhabi Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,19,0.0,Power loss
+2018,21,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,Renault,20,0.0,Collision

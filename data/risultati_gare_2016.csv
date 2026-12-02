@@ -1,0 +1,463 @@
+Season,Round,GrandPrix,DriverId,FullName,TeamName,Position,Points,Status
+2016,1,Australian Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,1,Australian Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2016,1,Australian Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2016,1,Australian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2016,1,Australian Grand Prix,massa,Felipe Massa,Williams,5,10.0,Finished
+2016,1,Australian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,6,8.0,Finished
+2016,1,Australian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,7,6.0,Finished
+2016,1,Australian Grand Prix,bottas,Valtteri Bottas,Williams,8,4.0,Finished
+2016,1,Australian Grand Prix,sainz,Carlos Sainz,Toro Rosso,9,2.0,Finished
+2016,1,Australian Grand Prix,max_verstappen,Max Verstappen,Toro Rosso,10,1.0,Finished
+2016,1,Australian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,11,0.0,Finished
+2016,1,Australian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,12,0.0,Finished
+2016,1,Australian Grand Prix,perez,Sergio Pérez,Force India,13,0.0,Finished
+2016,1,Australian Grand Prix,button,Jenson Button,McLaren,14,0.0,+1 Lap
+2016,1,Australian Grand Prix,nasr,Felipe Nasr,Sauber,15,0.0,+1 Lap
+2016,1,Australian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,16,0.0,+1 Lap
+2016,1,Australian Grand Prix,ericsson,Marcus Ericsson,Sauber,17,0.0,Engine
+2016,1,Australian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,18,0.0,Engine
+2016,1,Australian Grand Prix,haryanto,Rio Haryanto,Manor Marussia,19,0.0,Mechanical
+2016,1,Australian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,20,0.0,Collision
+2016,1,Australian Grand Prix,alonso,Fernando Alonso,McLaren,21,0.0,Collision
+2016,1,Australian Grand Prix,kvyat,Daniil Kvyat,Red Bull,22,0.0,Retired
+2016,2,Bahrain Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,2,Bahrain Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,2,18.0,Finished
+2016,2,Bahrain Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2016,2,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2016,2,Bahrain Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,5,10.0,Finished
+2016,2,Bahrain Grand Prix,max_verstappen,Max Verstappen,Toro Rosso,6,8.0,Finished
+2016,2,Bahrain Grand Prix,kvyat,Daniil Kvyat,Red Bull,7,6.0,+1 Lap
+2016,2,Bahrain Grand Prix,massa,Felipe Massa,Williams,8,4.0,+1 Lap
+2016,2,Bahrain Grand Prix,bottas,Valtteri Bottas,Williams,9,2.0,+1 Lap
+2016,2,Bahrain Grand Prix,vandoorne,Stoffel Vandoorne,McLaren,10,1.0,+1 Lap
+2016,2,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,11,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,ericsson,Marcus Ericsson,Sauber,12,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,13,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,nasr,Felipe Nasr,Sauber,14,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,Force India,15,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,perez,Sergio Pérez,Force India,16,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,haryanto,Rio Haryanto,Manor Marussia,17,0.0,+1 Lap
+2016,2,Bahrain Grand Prix,sainz,Carlos Sainz,Toro Rosso,18,0.0,Retired
+2016,2,Bahrain Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,19,0.0,Retired
+2016,2,Bahrain Grand Prix,button,Jenson Button,McLaren,20,0.0,Power Unit
+2016,2,Bahrain Grand Prix,vettel,Sebastian Vettel,Ferrari,21,0.0,Engine
+2016,2,Bahrain Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,22,0.0,Hydraulics
+2016,3,Chinese Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,3,Chinese Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2016,3,Chinese Grand Prix,kvyat,Daniil Kvyat,Red Bull,3,15.0,Finished
+2016,3,Chinese Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2016,3,Chinese Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,5,10.0,Finished
+2016,3,Chinese Grand Prix,massa,Felipe Massa,Williams,6,8.0,Finished
+2016,3,Chinese Grand Prix,hamilton,Lewis Hamilton,Mercedes,7,6.0,Finished
+2016,3,Chinese Grand Prix,max_verstappen,Max Verstappen,Toro Rosso,8,4.0,Finished
+2016,3,Chinese Grand Prix,sainz,Carlos Sainz,Toro Rosso,9,2.0,Finished
+2016,3,Chinese Grand Prix,bottas,Valtteri Bottas,Williams,10,1.0,Finished
+2016,3,Chinese Grand Prix,perez,Sergio Pérez,Force India,11,0.0,Finished
+2016,3,Chinese Grand Prix,alonso,Fernando Alonso,McLaren,12,0.0,Finished
+2016,3,Chinese Grand Prix,button,Jenson Button,McLaren,13,0.0,Finished
+2016,3,Chinese Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,14,0.0,+1 Lap
+2016,3,Chinese Grand Prix,hulkenberg,Nico Hülkenberg,Force India,15,0.0,+1 Lap
+2016,3,Chinese Grand Prix,ericsson,Marcus Ericsson,Sauber,16,0.0,+1 Lap
+2016,3,Chinese Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,17,0.0,+1 Lap
+2016,3,Chinese Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,18,0.0,+1 Lap
+2016,3,Chinese Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,19,0.0,+1 Lap
+2016,3,Chinese Grand Prix,nasr,Felipe Nasr,Sauber,20,0.0,+1 Lap
+2016,3,Chinese Grand Prix,haryanto,Rio Haryanto,Manor Marussia,21,0.0,+1 Lap
+2016,3,Chinese Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,22,0.0,+1 Lap
+2016,4,Russian Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,4,Russian Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2016,4,Russian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2016,4,Russian Grand Prix,bottas,Valtteri Bottas,Williams,4,12.0,Finished
+2016,4,Russian Grand Prix,massa,Felipe Massa,Williams,5,10.0,Finished
+2016,4,Russian Grand Prix,alonso,Fernando Alonso,McLaren,6,8.0,+1 Lap
+2016,4,Russian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,7,6.0,+1 Lap
+2016,4,Russian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,8,4.0,+1 Lap
+2016,4,Russian Grand Prix,perez,Sergio Pérez,Force India,9,2.0,+1 Lap
+2016,4,Russian Grand Prix,button,Jenson Button,McLaren,10,1.0,+1 Lap
+2016,4,Russian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,11,0.0,+1 Lap
+2016,4,Russian Grand Prix,sainz,Carlos Sainz,Toro Rosso,12,0.0,+1 Lap
+2016,4,Russian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,13,0.0,+1 Lap
+2016,4,Russian Grand Prix,ericsson,Marcus Ericsson,Sauber,14,0.0,+1 Lap
+2016,4,Russian Grand Prix,kvyat,Daniil Kvyat,Red Bull,15,0.0,+1 Lap
+2016,4,Russian Grand Prix,nasr,Felipe Nasr,Sauber,16,0.0,+1 Lap
+2016,4,Russian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,17,0.0,+1 Lap
+2016,4,Russian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,18,0.0,+2 Laps
+2016,4,Russian Grand Prix,max_verstappen,Max Verstappen,Toro Rosso,19,0.0,Power Unit
+2016,4,Russian Grand Prix,vettel,Sebastian Vettel,Ferrari,20,0.0,Collision
+2016,4,Russian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,21,0.0,Collision
+2016,4,Russian Grand Prix,haryanto,Rio Haryanto,Manor Marussia,22,0.0,Collision
+2016,5,Spanish Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2016,5,Spanish Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,2,18.0,Finished
+2016,5,Spanish Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2016,5,Spanish Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2016,5,Spanish Grand Prix,bottas,Valtteri Bottas,Williams,5,10.0,Finished
+2016,5,Spanish Grand Prix,sainz,Carlos Sainz,Toro Rosso,6,8.0,Finished
+2016,5,Spanish Grand Prix,perez,Sergio Pérez,Force India,7,6.0,Finished
+2016,5,Spanish Grand Prix,massa,Felipe Massa,Williams,8,4.0,Finished
+2016,5,Spanish Grand Prix,button,Jenson Button,McLaren,9,2.0,+1 Lap
+2016,5,Spanish Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,10,1.0,+1 Lap
+2016,5,Spanish Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,11,0.0,+1 Lap
+2016,5,Spanish Grand Prix,ericsson,Marcus Ericsson,Sauber,12,0.0,+1 Lap
+2016,5,Spanish Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,13,0.0,+1 Lap
+2016,5,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,14,0.0,+1 Lap
+2016,5,Spanish Grand Prix,nasr,Felipe Nasr,Sauber,15,0.0,+1 Lap
+2016,5,Spanish Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,16,0.0,+1 Lap
+2016,5,Spanish Grand Prix,haryanto,Rio Haryanto,Manor Marussia,17,0.0,+1 Lap
+2016,5,Spanish Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,18,0.0,Engine
+2016,5,Spanish Grand Prix,alonso,Fernando Alonso,McLaren,19,0.0,Engine
+2016,5,Spanish Grand Prix,hulkenberg,Nico Hülkenberg,Force India,20,0.0,Engine
+2016,5,Spanish Grand Prix,hamilton,Lewis Hamilton,Mercedes,21,0.0,Collision
+2016,5,Spanish Grand Prix,rosberg,Nico Rosberg,Mercedes,22,0.0,Collision
+2016,6,Monaco Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,6,Monaco Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,2,18.0,Finished
+2016,6,Monaco Grand Prix,perez,Sergio Pérez,Force India,3,15.0,Finished
+2016,6,Monaco Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2016,6,Monaco Grand Prix,alonso,Fernando Alonso,McLaren,5,10.0,Finished
+2016,6,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,Force India,6,8.0,Finished
+2016,6,Monaco Grand Prix,rosberg,Nico Rosberg,Mercedes,7,6.0,Finished
+2016,6,Monaco Grand Prix,sainz,Carlos Sainz,Toro Rosso,8,4.0,+1 Lap
+2016,6,Monaco Grand Prix,button,Jenson Button,McLaren,9,2.0,+1 Lap
+2016,6,Monaco Grand Prix,massa,Felipe Massa,Williams,10,1.0,+1 Lap
+2016,6,Monaco Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,11,0.0,+1 Lap
+2016,6,Monaco Grand Prix,bottas,Valtteri Bottas,Williams,12,0.0,+1 Lap
+2016,6,Monaco Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,13,0.0,+2 Laps
+2016,6,Monaco Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,14,0.0,+2 Laps
+2016,6,Monaco Grand Prix,haryanto,Rio Haryanto,Manor Marussia,15,0.0,+4 Laps
+2016,6,Monaco Grand Prix,ericsson,Marcus Ericsson,Sauber,16,0.0,Collision
+2016,6,Monaco Grand Prix,nasr,Felipe Nasr,Sauber,17,0.0,Retired
+2016,6,Monaco Grand Prix,max_verstappen,Max Verstappen,Red Bull,18,0.0,Accident
+2016,6,Monaco Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,19,0.0,Retired
+2016,6,Monaco Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,20,0.0,Accident
+2016,6,Monaco Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,21,0.0,Accident
+2016,6,Monaco Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,22,0.0,Accident
+2016,7,Canadian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,7,Canadian Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2016,7,Canadian Grand Prix,bottas,Valtteri Bottas,Williams,3,15.0,Finished
+2016,7,Canadian Grand Prix,max_verstappen,Max Verstappen,Red Bull,4,12.0,Finished
+2016,7,Canadian Grand Prix,rosberg,Nico Rosberg,Mercedes,5,10.0,Finished
+2016,7,Canadian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,6,8.0,Finished
+2016,7,Canadian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,7,6.0,Finished
+2016,7,Canadian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,8,4.0,+1 Lap
+2016,7,Canadian Grand Prix,sainz,Carlos Sainz,Toro Rosso,9,2.0,+1 Lap
+2016,7,Canadian Grand Prix,perez,Sergio Pérez,Force India,10,1.0,+1 Lap
+2016,7,Canadian Grand Prix,alonso,Fernando Alonso,McLaren,11,0.0,+1 Lap
+2016,7,Canadian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,12,0.0,+1 Lap
+2016,7,Canadian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,13,0.0,+2 Laps
+2016,7,Canadian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,14,0.0,+2 Laps
+2016,7,Canadian Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+2 Laps
+2016,7,Canadian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,16,0.0,+2 Laps
+2016,7,Canadian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,17,0.0,+2 Laps
+2016,7,Canadian Grand Prix,nasr,Felipe Nasr,Sauber,18,0.0,+2 Laps
+2016,7,Canadian Grand Prix,haryanto,Rio Haryanto,Manor Marussia,19,0.0,+2 Laps
+2016,7,Canadian Grand Prix,massa,Felipe Massa,Williams,20,0.0,Retired
+2016,7,Canadian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,21,0.0,Retired
+2016,7,Canadian Grand Prix,button,Jenson Button,McLaren,22,0.0,Power Unit
+2016,8,European Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,8,European Grand Prix,vettel,Sebastian Vettel,Ferrari,2,18.0,Finished
+2016,8,European Grand Prix,perez,Sergio Pérez,Force India,3,15.0,Finished
+2016,8,European Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,4,12.0,Finished
+2016,8,European Grand Prix,hamilton,Lewis Hamilton,Mercedes,5,10.0,Finished
+2016,8,European Grand Prix,bottas,Valtteri Bottas,Williams,6,8.0,Finished
+2016,8,European Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,7,6.0,Finished
+2016,8,European Grand Prix,max_verstappen,Max Verstappen,Red Bull,8,4.0,Finished
+2016,8,European Grand Prix,hulkenberg,Nico Hülkenberg,Force India,9,2.0,Finished
+2016,8,European Grand Prix,massa,Felipe Massa,Williams,10,1.0,Finished
+2016,8,European Grand Prix,button,Jenson Button,McLaren,11,0.0,Finished
+2016,8,European Grand Prix,nasr,Felipe Nasr,Sauber,12,0.0,+1 Lap
+2016,8,European Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,13,0.0,+1 Lap
+2016,8,European Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,14,0.0,+1 Lap
+2016,8,European Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,15,0.0,+1 Lap
+2016,8,European Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,16,0.0,+1 Lap
+2016,8,European Grand Prix,ericsson,Marcus Ericsson,Sauber,17,0.0,+1 Lap
+2016,8,European Grand Prix,haryanto,Rio Haryanto,Manor Marussia,18,0.0,+2 Laps
+2016,8,European Grand Prix,alonso,Fernando Alonso,McLaren,19,0.0,Gearbox
+2016,8,European Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,20,0.0,Brakes
+2016,8,European Grand Prix,sainz,Carlos Sainz,Toro Rosso,21,0.0,Suspension
+2016,8,European Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,22,0.0,Suspension
+2016,9,Austrian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,9,Austrian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2016,9,Austrian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,3,15.0,Finished
+2016,9,Austrian Grand Prix,rosberg,Nico Rosberg,Mercedes,4,12.0,Finished
+2016,9,Austrian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,5,10.0,Finished
+2016,9,Austrian Grand Prix,button,Jenson Button,McLaren,6,8.0,Finished
+2016,9,Austrian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,7,6.0,Finished
+2016,9,Austrian Grand Prix,sainz,Carlos Sainz,Toro Rosso,8,4.0,Finished
+2016,9,Austrian Grand Prix,bottas,Valtteri Bottas,Williams,9,2.0,+1 Lap
+2016,9,Austrian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,10,1.0,+1 Lap
+2016,9,Austrian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,11,0.0,+1 Lap
+2016,9,Austrian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,12,0.0,+1 Lap
+2016,9,Austrian Grand Prix,nasr,Felipe Nasr,Sauber,13,0.0,+1 Lap
+2016,9,Austrian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,14,0.0,+1 Lap
+2016,9,Austrian Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+1 Lap
+2016,9,Austrian Grand Prix,haryanto,Rio Haryanto,Manor Marussia,16,0.0,+1 Lap
+2016,9,Austrian Grand Prix,perez,Sergio Pérez,Force India,17,0.0,Brakes
+2016,9,Austrian Grand Prix,alonso,Fernando Alonso,McLaren,18,0.0,Battery
+2016,9,Austrian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,19,0.0,Brakes
+2016,9,Austrian Grand Prix,massa,Felipe Massa,Williams,20,0.0,Brakes
+2016,9,Austrian Grand Prix,vettel,Sebastian Vettel,Ferrari,21,0.0,Tyre
+2016,9,Austrian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,22,0.0,Retired
+2016,10,British Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,10,British Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2016,10,British Grand Prix,rosberg,Nico Rosberg,Mercedes,3,15.0,Finished
+2016,10,British Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,4,12.0,Finished
+2016,10,British Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,5,10.0,Finished
+2016,10,British Grand Prix,perez,Sergio Pérez,Force India,6,8.0,Finished
+2016,10,British Grand Prix,hulkenberg,Nico Hülkenberg,Force India,7,6.0,Finished
+2016,10,British Grand Prix,sainz,Carlos Sainz,Toro Rosso,8,4.0,Finished
+2016,10,British Grand Prix,vettel,Sebastian Vettel,Ferrari,9,2.0,Finished
+2016,10,British Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,10,1.0,Finished
+2016,10,British Grand Prix,massa,Felipe Massa,Williams,11,0.0,+1 Lap
+2016,10,British Grand Prix,button,Jenson Button,McLaren,12,0.0,+1 Lap
+2016,10,British Grand Prix,alonso,Fernando Alonso,McLaren,13,0.0,+1 Lap
+2016,10,British Grand Prix,bottas,Valtteri Bottas,Williams,14,0.0,+1 Lap
+2016,10,British Grand Prix,nasr,Felipe Nasr,Sauber,15,0.0,+1 Lap
+2016,10,British Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,16,0.0,+1 Lap
+2016,10,British Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,17,0.0,Gearbox
+2016,10,British Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,18,0.0,Gearbox
+2016,10,British Grand Prix,haryanto,Rio Haryanto,Manor Marussia,19,0.0,Spun off
+2016,10,British Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,20,0.0,Retired
+2016,10,British Grand Prix,ericsson,Marcus Ericsson,Sauber,21,0.0,Power Unit
+2016,10,British Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,22,0.0,Spun off
+2016,11,Hungarian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,11,Hungarian Grand Prix,rosberg,Nico Rosberg,Mercedes,2,18.0,Finished
+2016,11,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,3,15.0,Finished
+2016,11,Hungarian Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2016,11,Hungarian Grand Prix,max_verstappen,Max Verstappen,Red Bull,5,10.0,Finished
+2016,11,Hungarian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,6,8.0,Finished
+2016,11,Hungarian Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,+1 Lap
+2016,11,Hungarian Grand Prix,sainz,Carlos Sainz,Toro Rosso,8,4.0,+1 Lap
+2016,11,Hungarian Grand Prix,bottas,Valtteri Bottas,Williams,9,2.0,+1 Lap
+2016,11,Hungarian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,10,1.0,+1 Lap
+2016,11,Hungarian Grand Prix,perez,Sergio Pérez,Force India,11,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,12,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,13,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,14,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,15,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,16,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,nasr,Felipe Nasr,Sauber,17,0.0,+1 Lap
+2016,11,Hungarian Grand Prix,massa,Felipe Massa,Williams,18,0.0,+2 Laps
+2016,11,Hungarian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,19,0.0,+2 Laps
+2016,11,Hungarian Grand Prix,ericsson,Marcus Ericsson,Sauber,20,0.0,+2 Laps
+2016,11,Hungarian Grand Prix,haryanto,Rio Haryanto,Manor Marussia,21,0.0,+2 Laps
+2016,11,Hungarian Grand Prix,button,Jenson Button,McLaren,22,0.0,Oil leak
+2016,12,German Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,12,German Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,2,18.0,Finished
+2016,12,German Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2016,12,German Grand Prix,rosberg,Nico Rosberg,Mercedes,4,12.0,Finished
+2016,12,German Grand Prix,vettel,Sebastian Vettel,Ferrari,5,10.0,Finished
+2016,12,German Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,6,8.0,Finished
+2016,12,German Grand Prix,hulkenberg,Nico Hülkenberg,Force India,7,6.0,Finished
+2016,12,German Grand Prix,button,Jenson Button,McLaren,8,4.0,+1 Lap
+2016,12,German Grand Prix,bottas,Valtteri Bottas,Williams,9,2.0,+1 Lap
+2016,12,German Grand Prix,perez,Sergio Pérez,Force India,10,1.0,+1 Lap
+2016,12,German Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,11,0.0,+1 Lap
+2016,12,German Grand Prix,alonso,Fernando Alonso,McLaren,12,0.0,+1 Lap
+2016,12,German Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,13,0.0,+1 Lap
+2016,12,German Grand Prix,sainz,Carlos Sainz,Toro Rosso,14,0.0,+1 Lap
+2016,12,German Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,15,0.0,+1 Lap
+2016,12,German Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,16,0.0,+1 Lap
+2016,12,German Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,17,0.0,+2 Laps
+2016,12,German Grand Prix,ericsson,Marcus Ericsson,Sauber,18,0.0,+2 Laps
+2016,12,German Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,19,0.0,+2 Laps
+2016,12,German Grand Prix,haryanto,Rio Haryanto,Manor Marussia,20,0.0,+2 Laps
+2016,12,German Grand Prix,nasr,Felipe Nasr,Sauber,21,0.0,Power Unit
+2016,12,German Grand Prix,massa,Felipe Massa,Williams,22,0.0,Suspension
+2016,13,Belgian Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,13,Belgian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,2,18.0,Finished
+2016,13,Belgian Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2016,13,Belgian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,4,12.0,Finished
+2016,13,Belgian Grand Prix,perez,Sergio Pérez,Force India,5,10.0,Finished
+2016,13,Belgian Grand Prix,vettel,Sebastian Vettel,Ferrari,6,8.0,Finished
+2016,13,Belgian Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,Finished
+2016,13,Belgian Grand Prix,bottas,Valtteri Bottas,Williams,8,4.0,Finished
+2016,13,Belgian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,9,2.0,Finished
+2016,13,Belgian Grand Prix,massa,Felipe Massa,Williams,10,1.0,Finished
+2016,13,Belgian Grand Prix,max_verstappen,Max Verstappen,Red Bull,11,0.0,Finished
+2016,13,Belgian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,12,0.0,Finished
+2016,13,Belgian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,13,0.0,Finished
+2016,13,Belgian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,14,0.0,Finished
+2016,13,Belgian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,15,0.0,Finished
+2016,13,Belgian Grand Prix,ocon,Esteban Ocon,Manor Marussia,16,0.0,+1 Lap
+2016,13,Belgian Grand Prix,nasr,Felipe Nasr,Sauber,17,0.0,+1 Lap
+2016,13,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,18,0.0,Accident
+2016,13,Belgian Grand Prix,ericsson,Marcus Ericsson,Sauber,19,0.0,Gearbox
+2016,13,Belgian Grand Prix,sainz,Carlos Sainz,Toro Rosso,20,0.0,Puncture
+2016,13,Belgian Grand Prix,button,Jenson Button,McLaren,21,0.0,Collision damage
+2016,13,Belgian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,22,0.0,Collision damage
+2016,14,Italian Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,14,Italian Grand Prix,hamilton,Lewis Hamilton,Mercedes,2,18.0,Finished
+2016,14,Italian Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2016,14,Italian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,4,12.0,Finished
+2016,14,Italian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,5,10.0,Finished
+2016,14,Italian Grand Prix,bottas,Valtteri Bottas,Williams,6,8.0,Finished
+2016,14,Italian Grand Prix,max_verstappen,Max Verstappen,Red Bull,7,6.0,Finished
+2016,14,Italian Grand Prix,perez,Sergio Pérez,Force India,8,4.0,Finished
+2016,14,Italian Grand Prix,massa,Felipe Massa,Williams,9,2.0,Finished
+2016,14,Italian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,10,1.0,Finished
+2016,14,Italian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,11,0.0,+1 Lap
+2016,14,Italian Grand Prix,button,Jenson Button,McLaren,12,0.0,+1 Lap
+2016,14,Italian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,13,0.0,+1 Lap
+2016,14,Italian Grand Prix,alonso,Fernando Alonso,McLaren,14,0.0,+1 Lap
+2016,14,Italian Grand Prix,sainz,Carlos Sainz,Toro Rosso,15,0.0,+1 Lap
+2016,14,Italian Grand Prix,ericsson,Marcus Ericsson,Sauber,16,0.0,+1 Lap
+2016,14,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,17,0.0,+1 Lap
+2016,14,Italian Grand Prix,ocon,Esteban Ocon,Manor Marussia,18,0.0,+2 Laps
+2016,14,Italian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,19,0.0,Battery
+2016,14,Italian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,20,0.0,Oil leak
+2016,14,Italian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,21,0.0,Collision damage
+2016,14,Italian Grand Prix,nasr,Felipe Nasr,Sauber,22,0.0,Collision damage
+2016,15,Singapore Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,15,Singapore Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,2,18.0,Finished
+2016,15,Singapore Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2016,15,Singapore Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,4,12.0,Finished
+2016,15,Singapore Grand Prix,vettel,Sebastian Vettel,Ferrari,5,10.0,Finished
+2016,15,Singapore Grand Prix,max_verstappen,Max Verstappen,Red Bull,6,8.0,Finished
+2016,15,Singapore Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,Finished
+2016,15,Singapore Grand Prix,perez,Sergio Pérez,Force India,8,4.0,Finished
+2016,15,Singapore Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,9,2.0,Finished
+2016,15,Singapore Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,10,1.0,Finished
+2016,15,Singapore Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,11,0.0,+1 Lap
+2016,15,Singapore Grand Prix,massa,Felipe Massa,Williams,12,0.0,+1 Lap
+2016,15,Singapore Grand Prix,nasr,Felipe Nasr,Sauber,13,0.0,+1 Lap
+2016,15,Singapore Grand Prix,sainz,Carlos Sainz,Toro Rosso,14,0.0,+1 Lap
+2016,15,Singapore Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,15,0.0,+1 Lap
+2016,15,Singapore Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,16,0.0,+1 Lap
+2016,15,Singapore Grand Prix,ericsson,Marcus Ericsson,Sauber,17,0.0,+1 Lap
+2016,15,Singapore Grand Prix,ocon,Esteban Ocon,Manor Marussia,18,0.0,+2 Laps
+2016,15,Singapore Grand Prix,button,Jenson Button,McLaren,19,0.0,Brakes
+2016,15,Singapore Grand Prix,bottas,Valtteri Bottas,Williams,20,0.0,Overheating
+2016,15,Singapore Grand Prix,hulkenberg,Nico Hülkenberg,Force India,21,0.0,Collision
+2016,15,Singapore Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,22,0.0,Withdrew
+2016,16,Malaysian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,1,25.0,Finished
+2016,16,Malaysian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2016,16,Malaysian Grand Prix,rosberg,Nico Rosberg,Mercedes,3,15.0,Finished
+2016,16,Malaysian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,4,12.0,Finished
+2016,16,Malaysian Grand Prix,bottas,Valtteri Bottas,Williams,5,10.0,Finished
+2016,16,Malaysian Grand Prix,perez,Sergio Pérez,Force India,6,8.0,Finished
+2016,16,Malaysian Grand Prix,alonso,Fernando Alonso,McLaren,7,6.0,Finished
+2016,16,Malaysian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,8,4.0,Finished
+2016,16,Malaysian Grand Prix,button,Jenson Button,McLaren,9,2.0,Finished
+2016,16,Malaysian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,10,1.0,Finished
+2016,16,Malaysian Grand Prix,sainz,Carlos Sainz,Toro Rosso,11,0.0,Finished
+2016,16,Malaysian Grand Prix,ericsson,Marcus Ericsson,Sauber,12,0.0,+1 Lap
+2016,16,Malaysian Grand Prix,massa,Felipe Massa,Williams,13,0.0,+1 Lap
+2016,16,Malaysian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,14,0.0,+1 Lap
+2016,16,Malaysian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,15,0.0,+1 Lap
+2016,16,Malaysian Grand Prix,ocon,Esteban Ocon,Manor Marussia,16,0.0,+1 Lap
+2016,16,Malaysian Grand Prix,nasr,Felipe Nasr,Sauber,17,0.0,Brakes
+2016,16,Malaysian Grand Prix,hamilton,Lewis Hamilton,Mercedes,18,0.0,Engine
+2016,16,Malaysian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,19,0.0,Wheel nut
+2016,16,Malaysian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,20,0.0,Power loss
+2016,16,Malaysian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,21,0.0,Brakes
+2016,16,Malaysian Grand Prix,vettel,Sebastian Vettel,Ferrari,22,0.0,Collision
+2016,17,Japanese Grand Prix,rosberg,Nico Rosberg,Mercedes,1,25.0,Finished
+2016,17,Japanese Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2016,17,Japanese Grand Prix,hamilton,Lewis Hamilton,Mercedes,3,15.0,Finished
+2016,17,Japanese Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2016,17,Japanese Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,5,10.0,Finished
+2016,17,Japanese Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,6,8.0,Finished
+2016,17,Japanese Grand Prix,perez,Sergio Pérez,Force India,7,6.0,Finished
+2016,17,Japanese Grand Prix,hulkenberg,Nico Hülkenberg,Force India,8,4.0,Finished
+2016,17,Japanese Grand Prix,massa,Felipe Massa,Williams,9,2.0,Finished
+2016,17,Japanese Grand Prix,bottas,Valtteri Bottas,Williams,10,1.0,Finished
+2016,17,Japanese Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,11,0.0,Finished
+2016,17,Japanese Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,12,0.0,+1 Lap
+2016,17,Japanese Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,13,0.0,+1 Lap
+2016,17,Japanese Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,14,0.0,+1 Lap
+2016,17,Japanese Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+1 Lap
+2016,17,Japanese Grand Prix,alonso,Fernando Alonso,McLaren,16,0.0,+1 Lap
+2016,17,Japanese Grand Prix,sainz,Carlos Sainz,Toro Rosso,17,0.0,+1 Lap
+2016,17,Japanese Grand Prix,button,Jenson Button,McLaren,18,0.0,+1 Lap
+2016,17,Japanese Grand Prix,nasr,Felipe Nasr,Sauber,19,0.0,+1 Lap
+2016,17,Japanese Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,20,0.0,+1 Lap
+2016,17,Japanese Grand Prix,ocon,Esteban Ocon,Manor Marussia,21,0.0,+1 Lap
+2016,17,Japanese Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,22,0.0,+1 Lap
+2016,18,United States Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,18,United States Grand Prix,rosberg,Nico Rosberg,Mercedes,2,18.0,Finished
+2016,18,United States Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,3,15.0,Finished
+2016,18,United States Grand Prix,vettel,Sebastian Vettel,Ferrari,4,12.0,Finished
+2016,18,United States Grand Prix,alonso,Fernando Alonso,McLaren,5,10.0,Finished
+2016,18,United States Grand Prix,sainz,Carlos Sainz,Toro Rosso,6,8.0,Finished
+2016,18,United States Grand Prix,massa,Felipe Massa,Williams,7,6.0,+1 Lap
+2016,18,United States Grand Prix,perez,Sergio Pérez,Force India,8,4.0,+1 Lap
+2016,18,United States Grand Prix,button,Jenson Button,McLaren,9,2.0,+1 Lap
+2016,18,United States Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,10,1.0,+1 Lap
+2016,18,United States Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,11,0.0,+1 Lap
+2016,18,United States Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,12,0.0,+1 Lap
+2016,18,United States Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,13,0.0,+1 Lap
+2016,18,United States Grand Prix,ericsson,Marcus Ericsson,Sauber,14,0.0,+1 Lap
+2016,18,United States Grand Prix,nasr,Felipe Nasr,Sauber,15,0.0,+1 Lap
+2016,18,United States Grand Prix,bottas,Valtteri Bottas,Williams,16,0.0,+1 Lap
+2016,18,United States Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,17,0.0,+1 Lap
+2016,18,United States Grand Prix,ocon,Esteban Ocon,Manor Marussia,18,0.0,+2 Laps
+2016,18,United States Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,19,0.0,Wheel
+2016,18,United States Grand Prix,max_verstappen,Max Verstappen,Red Bull,20,0.0,Gearbox
+2016,18,United States Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,21,0.0,Brakes
+2016,18,United States Grand Prix,hulkenberg,Nico Hülkenberg,Force India,22,0.0,Collision
+2016,19,Mexican Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,19,Mexican Grand Prix,rosberg,Nico Rosberg,Mercedes,2,18.0,Finished
+2016,19,Mexican Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,3,15.0,Finished
+2016,19,Mexican Grand Prix,max_verstappen,Max Verstappen,Red Bull,4,12.0,Finished
+2016,19,Mexican Grand Prix,vettel,Sebastian Vettel,Ferrari,5,10.0,Finished
+2016,19,Mexican Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,6,8.0,Finished
+2016,19,Mexican Grand Prix,hulkenberg,Nico Hülkenberg,Force India,7,6.0,Finished
+2016,19,Mexican Grand Prix,bottas,Valtteri Bottas,Williams,8,4.0,Finished
+2016,19,Mexican Grand Prix,massa,Felipe Massa,Williams,9,2.0,Finished
+2016,19,Mexican Grand Prix,perez,Sergio Pérez,Force India,10,1.0,Finished
+2016,19,Mexican Grand Prix,ericsson,Marcus Ericsson,Sauber,11,0.0,+1 Lap
+2016,19,Mexican Grand Prix,button,Jenson Button,McLaren,12,0.0,+1 Lap
+2016,19,Mexican Grand Prix,alonso,Fernando Alonso,McLaren,13,0.0,+1 Lap
+2016,19,Mexican Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,14,0.0,+1 Lap
+2016,19,Mexican Grand Prix,nasr,Felipe Nasr,Sauber,15,0.0,+1 Lap
+2016,19,Mexican Grand Prix,sainz,Carlos Sainz,Toro Rosso,16,0.0,+1 Lap
+2016,19,Mexican Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,17,0.0,+1 Lap
+2016,19,Mexican Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,18,0.0,+1 Lap
+2016,19,Mexican Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,19,0.0,+1 Lap
+2016,19,Mexican Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,20,0.0,+1 Lap
+2016,19,Mexican Grand Prix,ocon,Esteban Ocon,Manor Marussia,21,0.0,+2 Laps
+2016,19,Mexican Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,22,0.0,Collision
+2016,20,Brazilian Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,20,Brazilian Grand Prix,rosberg,Nico Rosberg,Mercedes,2,18.0,Finished
+2016,20,Brazilian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2016,20,Brazilian Grand Prix,perez,Sergio Pérez,Force India,4,12.0,Finished
+2016,20,Brazilian Grand Prix,vettel,Sebastian Vettel,Ferrari,5,10.0,Finished
+2016,20,Brazilian Grand Prix,sainz,Carlos Sainz,Toro Rosso,6,8.0,Finished
+2016,20,Brazilian Grand Prix,hulkenberg,Nico Hülkenberg,Force India,7,6.0,Finished
+2016,20,Brazilian Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,8,4.0,Finished
+2016,20,Brazilian Grand Prix,nasr,Felipe Nasr,Sauber,9,2.0,Finished
+2016,20,Brazilian Grand Prix,alonso,Fernando Alonso,McLaren,10,1.0,Finished
+2016,20,Brazilian Grand Prix,bottas,Valtteri Bottas,Williams,11,0.0,Finished
+2016,20,Brazilian Grand Prix,ocon,Esteban Ocon,Manor Marussia,12,0.0,Finished
+2016,20,Brazilian Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,13,0.0,Finished
+2016,20,Brazilian Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,14,0.0,Finished
+2016,20,Brazilian Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,15,0.0,Finished
+2016,20,Brazilian Grand Prix,button,Jenson Button,McLaren,16,0.0,Finished
+2016,20,Brazilian Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,17,0.0,Retired
+2016,20,Brazilian Grand Prix,massa,Felipe Massa,Williams,18,0.0,Collision
+2016,20,Brazilian Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,19,0.0,Collision damage
+2016,20,Brazilian Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,20,0.0,Collision
+2016,20,Brazilian Grand Prix,ericsson,Marcus Ericsson,Sauber,21,0.0,Collision
+2016,20,Brazilian Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,22,0.0,Withdrew
+2016,21,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,Mercedes,1,25.0,Finished
+2016,21,Abu Dhabi Grand Prix,rosberg,Nico Rosberg,Mercedes,2,18.0,Finished
+2016,21,Abu Dhabi Grand Prix,vettel,Sebastian Vettel,Ferrari,3,15.0,Finished
+2016,21,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,Red Bull,4,12.0,Finished
+2016,21,Abu Dhabi Grand Prix,ricciardo,Daniel Ricciardo,Red Bull,5,10.0,Finished
+2016,21,Abu Dhabi Grand Prix,raikkonen,Kimi Räikkönen,Ferrari,6,8.0,Finished
+2016,21,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,Force India,7,6.0,Finished
+2016,21,Abu Dhabi Grand Prix,perez,Sergio Pérez,Force India,8,4.0,Finished
+2016,21,Abu Dhabi Grand Prix,massa,Felipe Massa,Williams,9,2.0,Finished
+2016,21,Abu Dhabi Grand Prix,alonso,Fernando Alonso,McLaren,10,1.0,Finished
+2016,21,Abu Dhabi Grand Prix,grosjean,Romain Grosjean,Haas F1 Team,11,0.0,Finished
+2016,21,Abu Dhabi Grand Prix,gutierrez,Esteban Gutiérrez,Haas F1 Team,12,0.0,Finished
+2016,21,Abu Dhabi Grand Prix,ocon,Esteban Ocon,Manor Marussia,13,0.0,+1 Lap
+2016,21,Abu Dhabi Grand Prix,wehrlein,Pascal Wehrlein,Manor Marussia,14,0.0,+1 Lap
+2016,21,Abu Dhabi Grand Prix,ericsson,Marcus Ericsson,Sauber,15,0.0,+1 Lap
+2016,21,Abu Dhabi Grand Prix,nasr,Felipe Nasr,Sauber,16,0.0,+1 Lap
+2016,21,Abu Dhabi Grand Prix,jolyon_palmer,Jolyon Palmer,Renault,17,0.0,+1 Lap
+2016,21,Abu Dhabi Grand Prix,sainz,Carlos Sainz,Toro Rosso,18,0.0,Collision damage
+2016,21,Abu Dhabi Grand Prix,kvyat,Daniil Kvyat,Toro Rosso,19,0.0,Gearbox
+2016,21,Abu Dhabi Grand Prix,button,Jenson Button,McLaren,20,0.0,Suspension
+2016,21,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,Williams,21,0.0,Suspension
+2016,21,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,Renault,22,0.0,Suspension
