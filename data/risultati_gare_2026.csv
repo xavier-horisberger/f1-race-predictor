@@ -1,0 +1,507 @@
+Season,Round,GrandPrix,DriverId,FullName,TeamName,Position,Points,Status
+2026,1,Australian Grand Prix,russell,George Russell,Mercedes,1,25.0,Finished
+2026,1,Australian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,2,18.0,Finished
+2026,1,Australian Grand Prix,leclerc,Charles Leclerc,Ferrari,3,15.0,Finished
+2026,1,Australian Grand Prix,hamilton,Lewis Hamilton,Ferrari,4,12.0,Finished
+2026,1,Australian Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2026,1,Australian Grand Prix,max_verstappen,Max Verstappen,Red Bull,6,8.0,Finished
+2026,1,Australian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,7,6.0,Lapped
+2026,1,Australian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,8,4.0,Lapped
+2026,1,Australian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,9,2.0,Lapped
+2026,1,Australian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,10,1.0,Lapped
+2026,1,Australian Grand Prix,ocon,Esteban Ocon,Haas F1 Team,11,0.0,Lapped
+2026,1,Australian Grand Prix,albon,Alexander Albon,Williams,12,0.0,Lapped
+2026,1,Australian Grand Prix,lawson,Liam Lawson,RB F1 Team,13,0.0,Lapped
+2026,1,Australian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,14,0.0,Lapped
+2026,1,Australian Grand Prix,sainz,Carlos Sainz,Williams,15,0.0,Lapped
+2026,1,Australian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,16,0.0,Lapped
+2026,1,Australian Grand Prix,stroll,Lance Stroll,Aston Martin,17,0.0,Lapped
+2026,1,Australian Grand Prix,alonso,Fernando Alonso,Aston Martin,18,0.0,Retired
+2026,1,Australian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,19,0.0,Retired
+2026,1,Australian Grand Prix,hadjar,Isack Hadjar,Red Bull,20,0.0,Retired
+2026,1,Australian Grand Prix,piastri,Oscar Piastri,McLaren,21,0.0,Did not start
+2026,1,Australian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,22,0.0,Did not start
+2026,2,Chinese Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,2,Chinese Grand Prix,russell,George Russell,Mercedes,2,18.0,Finished
+2026,2,Chinese Grand Prix,hamilton,Lewis Hamilton,Ferrari,3,15.0,Finished
+2026,2,Chinese Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,2,Chinese Grand Prix,bearman,Oliver Bearman,Haas F1 Team,5,10.0,Finished
+2026,2,Chinese Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,6,8.0,Finished
+2026,2,Chinese Grand Prix,lawson,Liam Lawson,RB F1 Team,7,6.0,Finished
+2026,2,Chinese Grand Prix,hadjar,Isack Hadjar,Red Bull,8,4.0,Finished
+2026,2,Chinese Grand Prix,sainz,Carlos Sainz,Williams,9,2.0,Lapped
+2026,2,Chinese Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,10,1.0,Lapped
+2026,2,Chinese Grand Prix,hulkenberg,Nico Hülkenberg,Audi,11,0.0,Lapped
+2026,2,Chinese Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,12,0.0,Lapped
+2026,2,Chinese Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,13,0.0,Lapped
+2026,2,Chinese Grand Prix,ocon,Esteban Ocon,Haas F1 Team,14,0.0,Lapped
+2026,2,Chinese Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,15,0.0,Lapped
+2026,2,Chinese Grand Prix,max_verstappen,Max Verstappen,Red Bull,16,0.0,Retired
+2026,2,Chinese Grand Prix,alonso,Fernando Alonso,Aston Martin,17,0.0,Retired
+2026,2,Chinese Grand Prix,stroll,Lance Stroll,Aston Martin,18,0.0,Retired
+2026,2,Chinese Grand Prix,piastri,Oscar Piastri,McLaren,19,0.0,Did not start
+2026,2,Chinese Grand Prix,norris,Lando Norris,McLaren,20,0.0,Did not start
+2026,2,Chinese Grand Prix,bortoleto,Gabriel Bortoleto,Audi,21,0.0,Did not start
+2026,2,Chinese Grand Prix,albon,Alexander Albon,Williams,22,0.0,Did not start
+2026,3,Japanese Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,3,Japanese Grand Prix,piastri,Oscar Piastri,McLaren,2,18.0,Finished
+2026,3,Japanese Grand Prix,leclerc,Charles Leclerc,Ferrari,3,15.0,Finished
+2026,3,Japanese Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2026,3,Japanese Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2026,3,Japanese Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,3,Japanese Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,7,6.0,Finished
+2026,3,Japanese Grand Prix,max_verstappen,Max Verstappen,Red Bull,8,4.0,Finished
+2026,3,Japanese Grand Prix,lawson,Liam Lawson,RB F1 Team,9,2.0,Finished
+2026,3,Japanese Grand Prix,ocon,Esteban Ocon,Haas F1 Team,10,1.0,Finished
+2026,3,Japanese Grand Prix,hulkenberg,Nico Hülkenberg,Audi,11,0.0,Finished
+2026,3,Japanese Grand Prix,hadjar,Isack Hadjar,Red Bull,12,0.0,Finished
+2026,3,Japanese Grand Prix,bortoleto,Gabriel Bortoleto,Audi,13,0.0,Finished
+2026,3,Japanese Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,14,0.0,Finished
+2026,3,Japanese Grand Prix,sainz,Carlos Sainz,Williams,15,0.0,Finished
+2026,3,Japanese Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,16,0.0,Finished
+2026,3,Japanese Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,17,0.0,Finished
+2026,3,Japanese Grand Prix,alonso,Fernando Alonso,Aston Martin,18,0.0,Lapped
+2026,3,Japanese Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,19,0.0,Lapped
+2026,3,Japanese Grand Prix,albon,Alexander Albon,Williams,20,0.0,Lapped
+2026,3,Japanese Grand Prix,stroll,Lance Stroll,Aston Martin,21,0.0,Retired
+2026,3,Japanese Grand Prix,bearman,Oliver Bearman,Haas F1 Team,22,0.0,Retired
+2026,4,Miami Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,4,Miami Grand Prix,norris,Lando Norris,McLaren,2,18.0,Finished
+2026,4,Miami Grand Prix,piastri,Oscar Piastri,McLaren,3,15.0,Finished
+2026,4,Miami Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2026,4,Miami Grand Prix,max_verstappen,Max Verstappen,Red Bull,5,10.0,Finished
+2026,4,Miami Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,4,Miami Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,7,6.0,Finished
+2026,4,Miami Grand Prix,leclerc,Charles Leclerc,Ferrari,8,4.0,Finished
+2026,4,Miami Grand Prix,sainz,Carlos Sainz,Williams,9,2.0,Finished
+2026,4,Miami Grand Prix,albon,Alexander Albon,Williams,10,1.0,Finished
+2026,4,Miami Grand Prix,bearman,Oliver Bearman,Haas F1 Team,11,0.0,Lapped
+2026,4,Miami Grand Prix,bortoleto,Gabriel Bortoleto,Audi,12,0.0,Lapped
+2026,4,Miami Grand Prix,ocon,Esteban Ocon,Haas F1 Team,13,0.0,Lapped
+2026,4,Miami Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,14,0.0,Lapped
+2026,4,Miami Grand Prix,alonso,Fernando Alonso,Aston Martin,15,0.0,Lapped
+2026,4,Miami Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,16,0.0,Lapped
+2026,4,Miami Grand Prix,stroll,Lance Stroll,Aston Martin,17,0.0,Lapped
+2026,4,Miami Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,18,0.0,Lapped
+2026,4,Miami Grand Prix,hulkenberg,Nico Hülkenberg,Audi,19,0.0,Retired
+2026,4,Miami Grand Prix,lawson,Liam Lawson,RB F1 Team,20,0.0,Retired
+2026,4,Miami Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,21,0.0,Retired
+2026,4,Miami Grand Prix,hadjar,Isack Hadjar,Red Bull,22,0.0,Retired
+2026,5,Canadian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,5,Canadian Grand Prix,hamilton,Lewis Hamilton,Ferrari,2,18.0,Finished
+2026,5,Canadian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2026,5,Canadian Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,5,Canadian Grand Prix,hadjar,Isack Hadjar,Red Bull,5,10.0,Lapped
+2026,5,Canadian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,6,8.0,Lapped
+2026,5,Canadian Grand Prix,lawson,Liam Lawson,RB F1 Team,7,6.0,Lapped
+2026,5,Canadian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,8,4.0,Lapped
+2026,5,Canadian Grand Prix,sainz,Carlos Sainz,Williams,9,2.0,Lapped
+2026,5,Canadian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,10,1.0,Lapped
+2026,5,Canadian Grand Prix,piastri,Oscar Piastri,McLaren,11,0.0,Lapped
+2026,5,Canadian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,12,0.0,Lapped
+2026,5,Canadian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,13,0.0,Lapped
+2026,5,Canadian Grand Prix,ocon,Esteban Ocon,Haas F1 Team,14,0.0,Lapped
+2026,5,Canadian Grand Prix,stroll,Lance Stroll,Aston Martin,15,0.0,Lapped
+2026,5,Canadian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,16,0.0,Lapped
+2026,5,Canadian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,17,0.0,Retired
+2026,5,Canadian Grand Prix,norris,Lando Norris,McLaren,18,0.0,Retired
+2026,5,Canadian Grand Prix,russell,George Russell,Mercedes,19,0.0,Retired
+2026,5,Canadian Grand Prix,alonso,Fernando Alonso,Aston Martin,20,0.0,Retired
+2026,5,Canadian Grand Prix,albon,Alexander Albon,Williams,21,0.0,Retired
+2026,5,Canadian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,22,0.0,Did not start
+2026,6,Monaco Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,6,Monaco Grand Prix,hamilton,Lewis Hamilton,Ferrari,2,18.0,Finished
+2026,6,Monaco Grand Prix,hadjar,Isack Hadjar,Red Bull,3,15.0,Finished
+2026,6,Monaco Grand Prix,piastri,Oscar Piastri,McLaren,4,12.0,Finished
+2026,6,Monaco Grand Prix,lawson,Liam Lawson,RB F1 Team,5,10.0,Finished
+2026,6,Monaco Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,6,8.0,Finished
+2026,6,Monaco Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,7,6.0,Finished
+2026,6,Monaco Grand Prix,albon,Alexander Albon,Williams,8,4.0,Finished
+2026,6,Monaco Grand Prix,ocon,Esteban Ocon,Haas F1 Team,9,2.0,Finished
+2026,6,Monaco Grand Prix,alonso,Fernando Alonso,Aston Martin,10,1.0,Finished
+2026,6,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,Audi,11,0.0,Finished
+2026,6,Monaco Grand Prix,russell,George Russell,Mercedes,12,0.0,Finished
+2026,6,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,Audi,13,0.0,Finished
+2026,6,Monaco Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,14,0.0,Finished
+2026,6,Monaco Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,15,0.0,Finished
+2026,6,Monaco Grand Prix,sainz,Carlos Sainz,Williams,16,0.0,Retired
+2026,6,Monaco Grand Prix,leclerc,Charles Leclerc,Ferrari,17,0.0,Retired
+2026,6,Monaco Grand Prix,stroll,Lance Stroll,Aston Martin,18,0.0,Retired
+2026,6,Monaco Grand Prix,norris,Lando Norris,McLaren,19,0.0,Retired
+2026,6,Monaco Grand Prix,bearman,Oliver Bearman,Haas F1 Team,20,0.0,Retired
+2026,6,Monaco Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,21,0.0,Retired
+2026,6,Monaco Grand Prix,max_verstappen,Max Verstappen,Red Bull,22,0.0,Retired
+2026,7,Barcelona Grand Prix,hamilton,Lewis Hamilton,Ferrari,1,25.0,Finished
+2026,7,Barcelona Grand Prix,russell,George Russell,Mercedes,2,18.0,Finished
+2026,7,Barcelona Grand Prix,norris,Lando Norris,McLaren,3,15.0,Finished
+2026,7,Barcelona Grand Prix,max_verstappen,Max Verstappen,Red Bull,4,12.0,Finished
+2026,7,Barcelona Grand Prix,piastri,Oscar Piastri,McLaren,5,10.0,Finished
+2026,7,Barcelona Grand Prix,hadjar,Isack Hadjar,Red Bull,6,8.0,Lapped
+2026,7,Barcelona Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,7,6.0,Lapped
+2026,7,Barcelona Grand Prix,lawson,Liam Lawson,RB F1 Team,8,4.0,Lapped
+2026,7,Barcelona Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,9,2.0,Lapped
+2026,7,Barcelona Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,10,1.0,Lapped
+2026,7,Barcelona Grand Prix,bortoleto,Gabriel Bortoleto,Audi,11,0.0,Lapped
+2026,7,Barcelona Grand Prix,sainz,Carlos Sainz,Williams,12,0.0,Lapped
+2026,7,Barcelona Grand Prix,ocon,Esteban Ocon,Haas F1 Team,13,0.0,Lapped
+2026,7,Barcelona Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,14,0.0,Lapped
+2026,7,Barcelona Grand Prix,leclerc,Charles Leclerc,Ferrari,15,0.0,Retired
+2026,7,Barcelona Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,16,0.0,Retired
+2026,7,Barcelona Grand Prix,bearman,Oliver Bearman,Haas F1 Team,17,0.0,Retired
+2026,7,Barcelona Grand Prix,albon,Alexander Albon,Williams,18,0.0,Lapped
+2026,7,Barcelona Grand Prix,alonso,Fernando Alonso,Aston Martin,19,0.0,Retired
+2026,7,Barcelona Grand Prix,hulkenberg,Nico Hülkenberg,Audi,20,0.0,Retired
+2026,7,Barcelona Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,21,0.0,Retired
+2026,7,Barcelona Grand Prix,stroll,Lance Stroll,Aston Martin,22,0.0,Retired
+2026,8,Austrian Grand Prix,russell,George Russell,Mercedes,1,25.0,Finished
+2026,8,Austrian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2026,8,Austrian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,3,15.0,Finished
+2026,8,Austrian Grand Prix,piastri,Oscar Piastri,McLaren,4,12.0,Finished
+2026,8,Austrian Grand Prix,hamilton,Lewis Hamilton,Ferrari,5,10.0,Finished
+2026,8,Austrian Grand Prix,hadjar,Isack Hadjar,Red Bull,6,8.0,Finished
+2026,8,Austrian Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2026,8,Austrian Grand Prix,leclerc,Charles Leclerc,Ferrari,8,4.0,Finished
+2026,8,Austrian Grand Prix,lawson,Liam Lawson,RB F1 Team,9,2.0,Lapped
+2026,8,Austrian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,10,1.0,Lapped
+2026,8,Austrian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,11,0.0,Lapped
+2026,8,Austrian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,12,0.0,Lapped
+2026,8,Austrian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,13,0.0,Lapped
+2026,8,Austrian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,14,0.0,Lapped
+2026,8,Austrian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,15,0.0,Lapped
+2026,8,Austrian Grand Prix,ocon,Esteban Ocon,Haas F1 Team,16,0.0,Lapped
+2026,8,Austrian Grand Prix,albon,Alexander Albon,Williams,17,0.0,Lapped
+2026,8,Austrian Grand Prix,alonso,Fernando Alonso,Aston Martin,18,0.0,Lapped
+2026,8,Austrian Grand Prix,stroll,Lance Stroll,Aston Martin,19,0.0,Retired
+2026,8,Austrian Grand Prix,sainz,Carlos Sainz,Williams,20,0.0,Retired
+2026,8,Austrian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,21,0.0,Retired
+2026,8,Austrian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,22,0.0,Retired
+2026,9,British Grand Prix,leclerc,Charles Leclerc,Ferrari,1,25.0,Finished
+2026,9,British Grand Prix,russell,George Russell,Mercedes,2,18.0,Finished
+2026,9,British Grand Prix,hamilton,Lewis Hamilton,Ferrari,3,15.0,Finished
+2026,9,British Grand Prix,norris,Lando Norris,McLaren,4,12.0,Finished
+2026,9,British Grand Prix,hadjar,Isack Hadjar,Red Bull,5,10.0,Finished
+2026,9,British Grand Prix,lawson,Liam Lawson,RB F1 Team,6,8.0,Finished
+2026,9,British Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,7,6.0,Finished
+2026,9,British Grand Prix,bortoleto,Gabriel Bortoleto,Audi,8,4.0,Finished
+2026,9,British Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,9,2.0,Finished
+2026,9,British Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,10,1.0,Finished
+2026,9,British Grand Prix,piastri,Oscar Piastri,McLaren,11,0.0,Finished
+2026,9,British Grand Prix,bearman,Oliver Bearman,Haas F1 Team,12,0.0,Finished
+2026,9,British Grand Prix,ocon,Esteban Ocon,Haas F1 Team,13,0.0,Finished
+2026,9,British Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,14,0.0,Finished
+2026,9,British Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,15,0.0,Finished
+2026,9,British Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,16,0.0,Finished
+2026,9,British Grand Prix,sainz,Carlos Sainz,Williams,17,0.0,Lapped
+2026,9,British Grand Prix,alonso,Fernando Alonso,Aston Martin,18,0.0,Lapped
+2026,9,British Grand Prix,stroll,Lance Stroll,Aston Martin,19,0.0,Lapped
+2026,9,British Grand Prix,max_verstappen,Max Verstappen,Red Bull,20,0.0,Retired
+2026,9,British Grand Prix,albon,Alexander Albon,Williams,21,0.0,Retired
+2026,9,British Grand Prix,hulkenberg,Nico Hülkenberg,Audi,22,0.0,Retired
+2026,10,Belgian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,10,Belgian Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2026,10,Belgian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2026,10,Belgian Grand Prix,hamilton,Lewis Hamilton,Ferrari,4,12.0,Finished
+2026,10,Belgian Grand Prix,piastri,Oscar Piastri,McLaren,5,10.0,Finished
+2026,10,Belgian Grand Prix,hadjar,Isack Hadjar,Red Bull,6,8.0,Finished
+2026,10,Belgian Grand Prix,norris,Lando Norris,McLaren,7,6.0,Finished
+2026,10,Belgian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,8,4.0,Finished
+2026,10,Belgian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,9,2.0,Finished
+2026,10,Belgian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,10,1.0,Finished
+2026,10,Belgian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,11,0.0,Finished
+2026,10,Belgian Grand Prix,lawson,Liam Lawson,RB F1 Team,12,0.0,Finished
+2026,10,Belgian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,13,0.0,Finished
+2026,10,Belgian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,14,0.0,Finished
+2026,10,Belgian Grand Prix,albon,Alexander Albon,Williams,15,0.0,Finished
+2026,10,Belgian Grand Prix,sainz,Carlos Sainz,Williams,16,0.0,Finished
+2026,10,Belgian Grand Prix,ocon,Esteban Ocon,Haas F1 Team,17,0.0,Finished
+2026,10,Belgian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,18,0.0,Lapped
+2026,10,Belgian Grand Prix,alonso,Fernando Alonso,Aston Martin,19,0.0,Lapped
+2026,10,Belgian Grand Prix,stroll,Lance Stroll,Aston Martin,20,0.0,Retired
+2026,10,Belgian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,21,0.0,Retired
+2026,10,Belgian Grand Prix,russell,George Russell,Mercedes,22,0.0,Retired
+2026,11,Hungarian Grand Prix,norris,Lando Norris,McLaren,1,25.0,Finished
+2026,11,Hungarian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2026,11,Hungarian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,3,15.0,Finished
+2026,11,Hungarian Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,11,Hungarian Grand Prix,hamilton,Lewis Hamilton,Ferrari,5,10.0,Finished
+2026,11,Hungarian Grand Prix,hadjar,Isack Hadjar,Red Bull,6,8.0,Finished
+2026,11,Hungarian Grand Prix,russell,George Russell,Mercedes,7,6.0,Finished
+2026,11,Hungarian Grand Prix,lawson,Liam Lawson,RB F1 Team,8,4.0,Lapped
+2026,11,Hungarian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,9,2.0,Lapped
+2026,11,Hungarian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,10,1.0,Lapped
+2026,11,Hungarian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,11,0.0,Lapped
+2026,11,Hungarian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,12,0.0,Lapped
+2026,11,Hungarian Grand Prix,stroll,Lance Stroll,Aston Martin,13,0.0,Lapped
+2026,11,Hungarian Grand Prix,alonso,Fernando Alonso,Aston Martin,14,0.0,Lapped
+2026,11,Hungarian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,15,0.0,Lapped
+2026,11,Hungarian Grand Prix,ocon,Esteban Ocon,Haas F1 Team,16,0.0,Lapped
+2026,11,Hungarian Grand Prix,albon,Alexander Albon,Williams,17,0.0,Lapped
+2026,11,Hungarian Grand Prix,sainz,Carlos Sainz,Williams,18,0.0,Lapped
+2026,11,Hungarian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,19,0.0,Lapped
+2026,11,Hungarian Grand Prix,piastri,Oscar Piastri,McLaren,20,0.0,Retired
+2026,11,Hungarian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,21,0.0,Retired
+2026,11,Hungarian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,22,0.0,Retired
+2026,12,Dutch Grand Prix,norris,Lando Norris,McLaren,1,25.0,Finished
+2026,12,Dutch Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,2,18.0,Finished
+2026,12,Dutch Grand Prix,russell,George Russell,Mercedes,3,15.0,Finished
+2026,12,Dutch Grand Prix,hamilton,Lewis Hamilton,Ferrari,4,12.0,Finished
+2026,12,Dutch Grand Prix,leclerc,Charles Leclerc,Ferrari,5,10.0,Finished
+2026,12,Dutch Grand Prix,piastri,Oscar Piastri,McLaren,6,8.0,Finished
+2026,12,Dutch Grand Prix,lawson,Liam Lawson,Red Bull,7,6.0,Finished
+2026,12,Dutch Grand Prix,hulkenberg,Nico Hülkenberg,Audi,8,4.0,Lapped
+2026,12,Dutch Grand Prix,alonso,Fernando Alonso,Aston Martin,9,2.0,Lapped
+2026,12,Dutch Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,10,1.0,Lapped
+2026,12,Dutch Grand Prix,tsunoda,Yuki Tsunoda,RB F1 Team,11,0.0,Lapped
+2026,12,Dutch Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,12,0.0,Lapped
+2026,12,Dutch Grand Prix,bortoleto,Gabriel Bortoleto,Audi,13,0.0,Lapped
+2026,12,Dutch Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,14,0.0,Lapped
+2026,12,Dutch Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,15,0.0,Lapped
+2026,12,Dutch Grand Prix,sainz,Carlos Sainz,Williams,16,0.0,Lapped
+2026,12,Dutch Grand Prix,albon,Alexander Albon,Williams,17,0.0,Retired
+2026,12,Dutch Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,18,0.0,Retired
+2026,12,Dutch Grand Prix,ocon,Esteban Ocon,Haas F1 Team,19,0.0,Retired
+2026,12,Dutch Grand Prix,stroll,Lance Stroll,Aston Martin,20,0.0,Retired
+2026,12,Dutch Grand Prix,bearman,Oliver Bearman,Haas F1 Team,21,0.0,Retired
+2026,12,Dutch Grand Prix,max_verstappen,Max Verstappen,Red Bull,22,0.0,Retired
+2026,13,Italian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,13,Italian Grand Prix,russell,George Russell,Mercedes,2,18.0,Finished
+2026,13,Italian Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2026,13,Italian Grand Prix,norris,Lando Norris,McLaren,4,12.0,Finished
+2026,13,Italian Grand Prix,piastri,Oscar Piastri,McLaren,5,10.0,Finished
+2026,13,Italian Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,13,Italian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,7,6.0,Finished
+2026,13,Italian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,8,4.0,Finished
+2026,13,Italian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,9,2.0,Finished
+2026,13,Italian Grand Prix,tsunoda,Yuki Tsunoda,RB F1 Team,10,1.0,Finished
+2026,13,Italian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,11,0.0,Finished
+2026,13,Italian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,12,0.0,Finished
+2026,13,Italian Grand Prix,sainz,Carlos Sainz,Williams,13,0.0,Finished
+2026,13,Italian Grand Prix,lawson,Liam Lawson,Red Bull,14,0.0,Finished
+2026,13,Italian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,15,0.0,Finished
+2026,13,Italian Grand Prix,ocon,Esteban Ocon,Haas F1 Team,16,0.0,Lapped
+2026,13,Italian Grand Prix,albon,Alexander Albon,Williams,17,0.0,Lapped
+2026,13,Italian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,18,0.0,Lapped
+2026,13,Italian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,19,0.0,Lapped
+2026,13,Italian Grand Prix,stroll,Lance Stroll,Aston Martin,20,0.0,Retired
+2026,13,Italian Grand Prix,alonso,Fernando Alonso,Aston Martin,21,0.0,Retired
+2026,13,Italian Grand Prix,leclerc,Charles Leclerc,Ferrari,22,0.0,Retired
+2026,14,Spanish Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,14,Spanish Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2026,14,Spanish Grand Prix,norris,Lando Norris,McLaren,3,15.0,Finished
+2026,14,Spanish Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,14,Spanish Grand Prix,russell,George Russell,Mercedes,5,10.0,Finished
+2026,14,Spanish Grand Prix,lawson,Liam Lawson,Red Bull,6,8.0,Finished
+2026,14,Spanish Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,7,6.0,Finished
+2026,14,Spanish Grand Prix,piastri,Oscar Piastri,McLaren,8,4.0,Finished
+2026,14,Spanish Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,9,2.0,Lapped
+2026,14,Spanish Grand Prix,hulkenberg,Nico Hülkenberg,Audi,10,1.0,Lapped
+2026,14,Spanish Grand Prix,ocon,Esteban Ocon,Haas F1 Team,11,0.0,Lapped
+2026,14,Spanish Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,12,0.0,Lapped
+2026,14,Spanish Grand Prix,bortoleto,Gabriel Bortoleto,Audi,13,0.0,Lapped
+2026,14,Spanish Grand Prix,tsunoda,Yuki Tsunoda,RB F1 Team,14,0.0,Lapped
+2026,14,Spanish Grand Prix,albon,Alexander Albon,Williams,15,0.0,Lapped
+2026,14,Spanish Grand Prix,bearman,Oliver Bearman,Haas F1 Team,16,0.0,Lapped
+2026,14,Spanish Grand Prix,alonso,Fernando Alonso,Aston Martin,17,0.0,Lapped
+2026,14,Spanish Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,18,0.0,Lapped
+2026,14,Spanish Grand Prix,sainz,Carlos Sainz,Williams,19,0.0,Retired
+2026,14,Spanish Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,20,0.0,Retired
+2026,14,Spanish Grand Prix,stroll,Lance Stroll,Aston Martin,21,0.0,Retired
+2026,14,Spanish Grand Prix,hamilton,Lewis Hamilton,Ferrari,22,0.0,Retired
+2026,15,Azerbaijan Grand Prix,russell,George Russell,Mercedes,1,25.0,Finished
+2026,15,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2026,15,Azerbaijan Grand Prix,hadjar,Isack Hadjar,Red Bull,3,15.0,Finished
+2026,15,Azerbaijan Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,15,Azerbaijan Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,5,10.0,Finished
+2026,15,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,15,Azerbaijan Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,7,6.0,Finished
+2026,15,Azerbaijan Grand Prix,ocon,Esteban Ocon,Haas F1 Team,8,4.0,Finished
+2026,15,Azerbaijan Grand Prix,bearman,Oliver Bearman,Haas F1 Team,9,2.0,Finished
+2026,15,Azerbaijan Grand Prix,sainz,Carlos Sainz,Williams,10,1.0,Finished
+2026,15,Azerbaijan Grand Prix,hulkenberg,Nico Hülkenberg,Audi,11,0.0,Finished
+2026,15,Azerbaijan Grand Prix,lawson,Liam Lawson,RB F1 Team,12,0.0,Finished
+2026,15,Azerbaijan Grand Prix,piastri,Oscar Piastri,McLaren,13,0.0,Finished
+2026,15,Azerbaijan Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,14,0.0,Finished
+2026,15,Azerbaijan Grand Prix,bortoleto,Gabriel Bortoleto,Audi,15,0.0,Finished
+2026,15,Azerbaijan Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,16,0.0,Retired
+2026,15,Azerbaijan Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,17,0.0,Retired
+2026,15,Azerbaijan Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,18,0.0,Retired
+2026,15,Azerbaijan Grand Prix,norris,Lando Norris,McLaren,19,0.0,Retired
+2026,15,Azerbaijan Grand Prix,albon,Alexander Albon,Williams,20,0.0,Retired
+2026,15,Azerbaijan Grand Prix,alonso,Fernando Alonso,Aston Martin,21,0.0,Retired
+2026,15,Azerbaijan Grand Prix,stroll,Lance Stroll,Aston Martin,22,0.0,Retired
+2026,16,Bahrain Grand Prix in Malaysia,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,antonelli,Andrea Kimi Antonelli,Mercedes,2,18.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,hamilton,Lewis Hamilton,Ferrari,3,15.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,hadjar,Isack Hadjar,Red Bull,5,10.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,piastri,Oscar Piastri,McLaren,6,8.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,lawson,Liam Lawson,RB F1 Team,7,6.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,alonso,Fernando Alonso,Aston Martin,8,4.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,norris,Lando Norris,McLaren,9,2.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,arvid_lindblad,Arvid Lindblad,RB F1 Team,10,1.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,hulkenberg,Nico Hülkenberg,Audi,11,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,stroll,Lance Stroll,Aston Martin,12,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,colapinto,Franco Colapinto,Alpine F1 Team,13,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,bearman,Oliver Bearman,Haas F1 Team,14,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,ocon,Esteban Ocon,Haas F1 Team,15,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,gasly,Pierre Gasly,Alpine F1 Team,16,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,sainz,Carlos Sainz,Williams,17,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,bortoleto,Gabriel Bortoleto,Audi,18,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,perez,Sergio Pérez,Cadillac F1 Team,19,0.0,Finished
+2026,16,Bahrain Grand Prix in Malaysia,russell,George Russell,Mercedes,20,0.0,Retired
+2026,16,Bahrain Grand Prix in Malaysia,albon,Alexander Albon,Williams,21,0.0,Retired
+2026,16,Bahrain Grand Prix in Malaysia,bottas,Valtteri Bottas,Cadillac F1 Team,22,0.0,Retired
+2026,17,Singapore Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2026,17,Singapore Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2026,17,Singapore Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,3,15.0,Finished
+2026,17,Singapore Grand Prix,norris,Lando Norris,McLaren,4,12.0,Finished
+2026,17,Singapore Grand Prix,piastri,Oscar Piastri,McLaren,5,10.0,Finished
+2026,17,Singapore Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,17,Singapore Grand Prix,lawson,Liam Lawson,RB F1 Team,7,6.0,Finished
+2026,17,Singapore Grand Prix,hulkenberg,Nico Hülkenberg,Audi,8,4.0,Finished
+2026,17,Singapore Grand Prix,russell,George Russell,Mercedes,9,2.0,Finished
+2026,17,Singapore Grand Prix,hadjar,Isack Hadjar,Red Bull,10,1.0,Finished
+2026,17,Singapore Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,11,0.0,Lapped
+2026,17,Singapore Grand Prix,bearman,Oliver Bearman,Haas F1 Team,12,0.0,Lapped
+2026,17,Singapore Grand Prix,ocon,Esteban Ocon,Haas F1 Team,13,0.0,Lapped
+2026,17,Singapore Grand Prix,sainz,Carlos Sainz,Williams,14,0.0,Lapped
+2026,17,Singapore Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,15,0.0,Lapped
+2026,17,Singapore Grand Prix,alonso,Fernando Alonso,Aston Martin,16,0.0,Lapped
+2026,17,Singapore Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,17,0.0,Lapped
+2026,17,Singapore Grand Prix,albon,Alexander Albon,Williams,18,0.0,Retired
+2026,17,Singapore Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,19,0.0,Lapped
+2026,17,Singapore Grand Prix,stroll,Lance Stroll,Aston Martin,20,0.0,Retired
+2026,17,Singapore Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,21,0.0,Retired
+2026,17,Singapore Grand Prix,bortoleto,Gabriel Bortoleto,Audi,22,0.0,Retired
+2026,18,United States Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,18,United States Grand Prix,leclerc,Charles Leclerc,Ferrari,2,18.0,Finished
+2026,18,United States Grand Prix,max_verstappen,Max Verstappen,Red Bull,3,15.0,Finished
+2026,18,United States Grand Prix,hamilton,Lewis Hamilton,Ferrari,4,12.0,Finished
+2026,18,United States Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2026,18,United States Grand Prix,hadjar,Isack Hadjar,Red Bull,6,8.0,Finished
+2026,18,United States Grand Prix,piastri,Oscar Piastri,McLaren,7,6.0,Finished
+2026,18,United States Grand Prix,russell,George Russell,Mercedes,8,4.0,Finished
+2026,18,United States Grand Prix,lawson,Liam Lawson,RB F1 Team,9,2.0,Finished
+2026,18,United States Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,10,1.0,Finished
+2026,18,United States Grand Prix,hulkenberg,Nico Hülkenberg,Audi,11,0.0,Finished
+2026,18,United States Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,12,0.0,Lapped
+2026,18,United States Grand Prix,bortoleto,Gabriel Bortoleto,Audi,13,0.0,Lapped
+2026,18,United States Grand Prix,ocon,Esteban Ocon,Haas F1 Team,14,0.0,Lapped
+2026,18,United States Grand Prix,stroll,Lance Stroll,Aston Martin,15,0.0,Lapped
+2026,18,United States Grand Prix,alonso,Fernando Alonso,Aston Martin,16,0.0,Lapped
+2026,18,United States Grand Prix,albon,Alexander Albon,Williams,17,0.0,Lapped
+2026,18,United States Grand Prix,sainz,Carlos Sainz,Williams,18,0.0,Lapped
+2026,18,United States Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,19,0.0,Lapped
+2026,18,United States Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,20,0.0,Retired
+2026,18,United States Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,21,0.0,Retired
+2026,18,United States Grand Prix,bearman,Oliver Bearman,Haas F1 Team,22,0.0,Retired
+2026,19,Mexico City Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2026,19,Mexico City Grand Prix,hamilton,Lewis Hamilton,Ferrari,2,18.0,Finished
+2026,19,Mexico City Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,3,15.0,Finished
+2026,19,Mexico City Grand Prix,leclerc,Charles Leclerc,Ferrari,4,12.0,Finished
+2026,19,Mexico City Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2026,19,Mexico City Grand Prix,russell,George Russell,Mercedes,6,8.0,Finished
+2026,19,Mexico City Grand Prix,lawson,Liam Lawson,RB F1 Team,7,6.0,Finished
+2026,19,Mexico City Grand Prix,bortoleto,Gabriel Bortoleto,Audi,8,4.0,Finished
+2026,19,Mexico City Grand Prix,hadjar,Isack Hadjar,Red Bull,9,2.0,Finished
+2026,19,Mexico City Grand Prix,ryo_hirakawa,Ryo Hirakawa,Haas F1 Team,10,1.0,Finished
+2026,19,Mexico City Grand Prix,albon,Alexander Albon,Williams,11,0.0,Finished
+2026,19,Mexico City Grand Prix,sainz,Carlos Sainz,Williams,12,0.0,Finished
+2026,19,Mexico City Grand Prix,piastri,Oscar Piastri,McLaren,13,0.0,Finished
+2026,19,Mexico City Grand Prix,hulkenberg,Nico Hülkenberg,Audi,14,0.0,Finished
+2026,19,Mexico City Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,15,0.0,Finished
+2026,19,Mexico City Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,16,0.0,Finished
+2026,19,Mexico City Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,17,0.0,Finished
+2026,19,Mexico City Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,18,0.0,Retired
+2026,19,Mexico City Grand Prix,bearman,Oliver Bearman,Haas F1 Team,19,0.0,Retired
+2026,19,Mexico City Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,20,0.0,Retired
+2026,19,Mexico City Grand Prix,stroll,Lance Stroll,Aston Martin,21,0.0,Retired
+2026,19,Mexico City Grand Prix,alonso,Fernando Alonso,Aston Martin,22,0.0,Retired
+2026,20,Brazilian Grand Prix,norris,Lando Norris,McLaren,1,25.0,Finished
+2026,20,Brazilian Grand Prix,max_verstappen,Max Verstappen,Red Bull,2,18.0,Finished
+2026,20,Brazilian Grand Prix,hadjar,Isack Hadjar,Red Bull,3,15.0,Finished
+2026,20,Brazilian Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2026,20,Brazilian Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,5,10.0,Finished
+2026,20,Brazilian Grand Prix,piastri,Oscar Piastri,McLaren,6,8.0,Finished
+2026,20,Brazilian Grand Prix,lawson,Liam Lawson,RB F1 Team,7,6.0,Finished
+2026,20,Brazilian Grand Prix,leclerc,Charles Leclerc,Ferrari,8,4.0,Finished
+2026,20,Brazilian Grand Prix,hamilton,Lewis Hamilton,Ferrari,9,2.0,Lapped
+2026,20,Brazilian Grand Prix,hulkenberg,Nico Hülkenberg,Audi,10,1.0,Lapped
+2026,20,Brazilian Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,11,0.0,Lapped
+2026,20,Brazilian Grand Prix,alonso,Fernando Alonso,Aston Martin,12,0.0,Lapped
+2026,20,Brazilian Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,13,0.0,Lapped
+2026,20,Brazilian Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,14,0.0,Lapped
+2026,20,Brazilian Grand Prix,albon,Alexander Albon,Williams,15,0.0,Lapped
+2026,20,Brazilian Grand Prix,bortoleto,Gabriel Bortoleto,Audi,16,0.0,Lapped
+2026,20,Brazilian Grand Prix,bearman,Oliver Bearman,Haas F1 Team,17,0.0,Lapped
+2026,20,Brazilian Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,18,0.0,Lapped
+2026,20,Brazilian Grand Prix,sainz,Carlos Sainz,Williams,19,0.0,Lapped
+2026,20,Brazilian Grand Prix,rafael_camara,Rafael Camara,Haas F1 Team,20,0.0,Lapped
+2026,20,Brazilian Grand Prix,stroll,Lance Stroll,Aston Martin,21,0.0,Retired
+2026,20,Brazilian Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,22,0.0,Did not start
+2026,21,Las Vegas Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2026,21,Las Vegas Grand Prix,norris,Lando Norris,McLaren,2,18.0,Finished
+2026,21,Las Vegas Grand Prix,piastri,Oscar Piastri,McLaren,3,15.0,Finished
+2026,21,Las Vegas Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,4,12.0,Finished
+2026,21,Las Vegas Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,5,10.0,Finished
+2026,21,Las Vegas Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,6,8.0,Finished
+2026,21,Las Vegas Grand Prix,hamilton,Lewis Hamilton,Ferrari,7,6.0,Finished
+2026,21,Las Vegas Grand Prix,sainz,Carlos Sainz,Williams,8,4.0,Finished
+2026,21,Las Vegas Grand Prix,russell,George Russell,Mercedes,9,2.0,Finished
+2026,21,Las Vegas Grand Prix,leclerc,Charles Leclerc,Ferrari,10,1.0,Finished
+2026,21,Las Vegas Grand Prix,hulkenberg,Nico Hülkenberg,Audi,11,0.0,Finished
+2026,21,Las Vegas Grand Prix,bortoleto,Gabriel Bortoleto,Audi,12,0.0,Finished
+2026,21,Las Vegas Grand Prix,bearman,Oliver Bearman,Haas F1 Team,13,0.0,Finished
+2026,21,Las Vegas Grand Prix,lawson,Liam Lawson,RB F1 Team,14,0.0,Finished
+2026,21,Las Vegas Grand Prix,hadjar,Isack Hadjar,Red Bull,15,0.0,Finished
+2026,21,Las Vegas Grand Prix,rafael_camara,Rafael Camara,Haas F1 Team,16,0.0,Finished
+2026,21,Las Vegas Grand Prix,stroll,Lance Stroll,Aston Martin,17,0.0,Finished
+2026,21,Las Vegas Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,18,0.0,Finished
+2026,21,Las Vegas Grand Prix,alonso,Fernando Alonso,Aston Martin,19,0.0,Retired
+2026,21,Las Vegas Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,20,0.0,Retired
+2026,21,Las Vegas Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,21,0.0,Retired
+2026,21,Las Vegas Grand Prix,albon,Alexander Albon,Williams,22,0.0,Did not start
+2026,22,Qatar Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,1,25.0,Finished
+2026,22,Qatar Grand Prix,russell,George Russell,Mercedes,2,18.0,Finished
+2026,22,Qatar Grand Prix,piastri,Oscar Piastri,McLaren,3,15.0,Finished
+2026,22,Qatar Grand Prix,max_verstappen,Max Verstappen,Red Bull,4,12.0,Finished
+2026,22,Qatar Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2026,22,Qatar Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,22,Qatar Grand Prix,leclerc,Charles Leclerc,Ferrari,7,6.0,Finished
+2026,22,Qatar Grand Prix,hadjar,Isack Hadjar,Red Bull,8,4.0,Finished
+2026,22,Qatar Grand Prix,lawson,Liam Lawson,RB F1 Team,9,2.0,Lapped
+2026,22,Qatar Grand Prix,bortoleto,Gabriel Bortoleto,Audi,10,1.0,Lapped
+2026,22,Qatar Grand Prix,bearman,Oliver Bearman,Haas F1 Team,11,0.0,Lapped
+2026,22,Qatar Grand Prix,hulkenberg,Nico Hülkenberg,Audi,12,0.0,Lapped
+2026,22,Qatar Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,13,0.0,Lapped
+2026,22,Qatar Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,14,0.0,Lapped
+2026,22,Qatar Grand Prix,sainz,Carlos Sainz,Williams,15,0.0,Lapped
+2026,22,Qatar Grand Prix,rafael_camara,Rafael Camara,Haas F1 Team,16,0.0,Lapped
+2026,22,Qatar Grand Prix,albon,Alexander Albon,Williams,17,0.0,Lapped
+2026,22,Qatar Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,18,0.0,Lapped
+2026,22,Qatar Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,19,0.0,Lapped
+2026,22,Qatar Grand Prix,alonso,Fernando Alonso,Aston Martin,20,0.0,Retired
+2026,22,Qatar Grand Prix,stroll,Lance Stroll,Aston Martin,21,0.0,Retired
+2026,22,Qatar Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,22,0.0,Retired
+2026,23,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,Red Bull,1,25.0,Finished
+2026,23,Abu Dhabi Grand Prix,piastri,Oscar Piastri,McLaren,2,18.0,Finished
+2026,23,Abu Dhabi Grand Prix,antonelli,Andrea Kimi Antonelli,Mercedes,3,15.0,Finished
+2026,23,Abu Dhabi Grand Prix,russell,George Russell,Mercedes,4,12.0,Finished
+2026,23,Abu Dhabi Grand Prix,norris,Lando Norris,McLaren,5,10.0,Finished
+2026,23,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,Ferrari,6,8.0,Finished
+2026,23,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,Ferrari,7,6.0,Finished
+2026,23,Abu Dhabi Grand Prix,hadjar,Isack Hadjar,Red Bull,8,4.0,Finished
+2026,23,Abu Dhabi Grand Prix,gasly,Pierre Gasly,Alpine F1 Team,9,2.0,Finished
+2026,23,Abu Dhabi Grand Prix,bearman,Oliver Bearman,Haas F1 Team,10,1.0,Finished
+2026,23,Abu Dhabi Grand Prix,colapinto,Franco Colapinto,Alpine F1 Team,11,0.0,Finished
+2026,23,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,Audi,12,0.0,Finished
+2026,23,Abu Dhabi Grand Prix,lawson,Liam Lawson,RB F1 Team,13,0.0,Finished
+2026,23,Abu Dhabi Grand Prix,sainz,Carlos Sainz,Williams,14,0.0,Lapped
+2026,23,Abu Dhabi Grand Prix,rafael_camara,Rafael Camara,Haas F1 Team,15,0.0,Lapped
+2026,23,Abu Dhabi Grand Prix,alonso,Fernando Alonso,Aston Martin,16,0.0,Lapped
+2026,23,Abu Dhabi Grand Prix,albon,Alexander Albon,Williams,17,0.0,Lapped
+2026,23,Abu Dhabi Grand Prix,stroll,Lance Stroll,Aston Martin,18,0.0,Lapped
+2026,23,Abu Dhabi Grand Prix,perez,Sergio Pérez,Cadillac F1 Team,19,0.0,Lapped
+2026,23,Abu Dhabi Grand Prix,bortoleto,Gabriel Bortoleto,Audi,20,0.0,Retired
+2026,23,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,Cadillac F1 Team,21,0.0,Retired
+2026,23,Abu Dhabi Grand Prix,arvid_lindblad,Arvid Lindblad,RB F1 Team,22,0.0,Retired
